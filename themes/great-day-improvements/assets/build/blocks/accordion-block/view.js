@@ -1,0 +1,1 @@
+!function(c){"use strict";c(document).ready((function(){c(".accordion-title").click((function(){const o=c(this).closest(".accordions"),t=c(this).closest(".accordion"),i=c(this).next(".accordion-content");o.find(".accordion-content").not(i).slideUp(),o.find(".accordion").not(t).removeClass("is_active"),i.slideToggle(),t.toggleClass("is_active")}))}))}(jQuery);

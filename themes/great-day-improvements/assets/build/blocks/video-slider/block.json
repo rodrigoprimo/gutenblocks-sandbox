@@ -1,0 +1,46 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/video-slider",
+  "version": "0.1.0",
+  "apiVersion": 3,
+  "title": "Video Slider",
+  "category": "great-day-improvements",
+  "icon": "dashicons dashicons-slides",
+  "description": "A customizable video slider for showcasing multiple videos, including YouTube and other sources.",
+  "keywords": [
+    "slider",
+    "iframe"
+  ],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+    "dataArray": {
+      "type": "array",
+      "default": []
+    },
+    "displayAutoslide": {
+      "type": "boolean",
+      "default": false
+    },
+    "displayDots": {
+      "type": "boolean",
+      "default": true
+    },
+    "displayArrows": {
+      "type": "boolean",
+      "default": false
+    },
+    "slideToShow": {
+      "type": "number",
+      "default": 3
+    }
+  },
+  "editorScript": "file:./index.js",
+  "viewScript": [
+    "file:./view.js"
+  ],
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

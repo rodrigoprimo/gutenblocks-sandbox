@@ -1,0 +1,30 @@
+// .service-grid-wrapper { 
+//     .service-grid__inner { 
+//         .service-grid__item {
+//             .service-grid__image {
+//                 background-color: var(--wp--preset--color--lightgray);
+//                 font-size: 0;
+//                 .image-select-wrap {
+//                     height: 300px;
+//                     width: 100%;
+//                     display: flex;
+//                     align-items: center;
+//                     justify-content: center;
+//                 }
+//             }
+//         }
+//     }
+// }
+
+.gallery-grid-wrapper {
+    .gallery-grid__inner {
+        .gallery-item__wrap {
+            .gallery-grid__content-box{
+                padding: 50px;
+                p{
+                    margin: 0;
+                }
+            }
+        }
+    }
+}

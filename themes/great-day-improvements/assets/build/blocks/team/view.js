@@ -1,0 +1,1 @@
+!function(i){"use strict";i(document).ready((function(){const s=i(".team-section .items");function n(){s.each((function(s,n){const o=i(n);i(window).width()<=767?o.hasClass("slick-initialized")||o.slick({infinite:!0,slidesToShow:1,slidesToScroll:1,arrows:!0,dots:!0}):o.hasClass("slick-initialized")&&o.slick("unslick")}))}n(),i(window).on("resize",(function(){n()}))}))}(jQuery);

@@ -1,0 +1,71 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "gdi-service-locator/browse-locations",
+  "version": "0.1.0",
+  "apiVersion": 3,
+  "title": "Browse Locations block",
+  "category": "gdi-service-locator",
+  "icon": "dashicons dashicons-groups gdi-service-locator-block-icon",
+  "description": "The browse locations block.",
+  "keywords": [
+    "Browse",
+    "Locations"
+  ],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "gdi-service-locator",
+  "attributes": {
+    "blockID": {
+      "type": "string",
+      "default": ""
+    },
+    "heading": {
+      "type": "string",
+      "default": ""
+    },
+    "desc": {
+      "type": "string",
+      "default": ""
+    },
+    "linkText": {
+      "type": "string",
+      "default": "Browse Locations"
+    },
+    "showHeading": {
+      "type": "boolean",
+      "default": true
+    },
+    "showDesc": {
+      "type": "boolean",
+      "default": false
+    },
+    "showLinkText": {
+      "type": "boolean",
+      "default": true
+    },
+    "bgColor": {
+      "type": "string",
+      "default": "var(--wp--preset--color--secondary)"
+    },
+    "headingColor": {
+      "type": "string",
+      "default": "var(--wp--preset--color--white)"
+    },
+    "descColor": {
+      "type": "string",
+      "default": "var(--wp--preset--color--white)"
+    },
+    "linkTextColor": {
+      "type": "string",
+      "default": "var(--wp--preset--color--white)"
+    },
+    "layout": {
+      "type": "string",
+      "default": "layout-1"
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

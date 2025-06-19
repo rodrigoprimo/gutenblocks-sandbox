@@ -1,0 +1,43 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/popular-posts",
+  "version": "0.1.0",
+  "title": "Popular Posts",
+  "category": "great-day-improvements",
+  "icon": "list-view",
+  "description": "This block displays most popular posts",
+  "keywords": [
+    "Popular",
+    "Posts",
+    "Most"
+  ],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+    "limit": {
+      "type": "number",
+      "default": 4
+    },
+    "heading": {
+      "type": "string",
+      "default": "Most Popular"
+    },
+    "borderColor": {
+      "type": "string",
+      "default": ""
+    },
+    "headingColor": {
+      "type": "string",
+      "default": ""
+    },
+    "titleColor": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

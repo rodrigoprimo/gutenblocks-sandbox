@@ -1,0 +1,1313 @@
+{
+    "key": "group_670786b661284",
+    "title": "Site Wizard",
+    "fields": [
+        {
+            "key": "field_670786b662c42",
+            "label": "Theme Customizer",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_670787344bbc0",
+            "label": "Select Theme",
+            "name": "gdi_select_theme",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Fonts, Color scheme and Layout in Templates and Blocks will be loaded based on this selection.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "great-day-improvements": "Great Day Improvements",
+                "leafguard-child": "Leafguard Child"
+            },
+            "default_value": false,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": ""
+        },
+        {
+            "key": "field_670788ad24569",
+            "label": "Site Title",
+            "name": "gdi_site_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Enter the title of your site.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_67078c492456b",
+            "label": "Web Logo",
+            "name": "gdi_site_logo",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "Upload the logo to be displayed on desktop and larger screens.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "id",
+            "library": "all",
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": "",
+            "allow_in_bindings": 1,
+            "preview_size": "medium"
+        },
+        {
+            "key": "field_67059c495369a",
+            "label": "Site Favicon",
+            "name": "gdi_favicon",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "The Site Icon (Favicon) is displayed in browser tabs, bookmark bars. Please upload a square image that is at least 512 × 512 pixels for optimal display.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "id",
+            "library": "all",
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": "ico,png",
+            "allow_in_bindings": 1,
+            "preview_size": "thumbnail"
+        },
+        {
+            "key": "field_6748025a868bc",
+            "label": "Make Top Header Sticky",
+            "name": "make_top_header_sticky",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Enable this option to keep the top header fixed at the top of the page while scrolling. Disable it to allow the header to scroll with the page.",
+            "default_value": 0,
+            "allow_in_bindings": 0,
+            "ui_on_text": "Yes",
+            "ui_off_text": "No",
+            "ui": 1
+        },
+        {
+            "key": "field_6748036a868bc",
+            "label": "Make Bottom Header Sticky",
+            "name": "make_bottom_header_sticky",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Enable this option to keep the bottom header fixed at the top of the page while scrolling. Disable it to allow the header to scroll with the page.",
+            "default_value": 0,
+            "allow_in_bindings": 0,
+            "ui_on_text": "Yes",
+            "ui_off_text": "No",
+            "ui": 1
+        },
+        {
+            "key": "field_6707afe1f7237",
+            "label": "Auto Create Pages List",
+            "name": "gdi_auto_create_pages",
+            "aria-label": "",
+            "type": "group",
+            "instructions": "Configure the list of pages to be auto-created. You can select existing pages or create new ones.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "sub_fields": [
+                {
+                    "key": "field_6708ca9159a1f",
+                    "label": "",
+                    "name": "gdi_auto_create_pages_list",
+                    "aria-label": "",
+                    "type": "repeater",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "layout": "row",
+                    "pagination": 0,
+                    "min": 1,
+                    "max": 0,
+                    "collapsed": "",
+                    "button_label": "Add Row",
+                    "rows_per_page": 20,
+                    "sub_fields": [
+                        {
+                            "key": "field_6707b006edcec",
+                            "label": "Page",
+                            "name": "page",
+                            "aria-label": "",
+                            "type": "group",
+                            "instructions": "Enter the details for the new page if you are creating a new one.",
+                            "required": 0,
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_67171cbe07f7a",
+                                        "operator": "==",
+                                        "value": "new"
+                                    }
+                                ]
+                            ],
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "block",
+                            "parent_repeater": "field_6708ca9159a1f",
+                            "sub_fields": [
+                                {
+                                    "key": "field_67171ca707f79",
+                                    "label": "Page Title",
+                                    "name": "page_title",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "Enter the title for the new page.",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "allow_in_bindings": 0,
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": ""
+                                },
+                                {
+                                    "key": "field_6708c2c56b175",
+                                    "label": "Page Slug",
+                                    "name": "page_slug",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "Enter the slug for the new page (this will be used in the URL).",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "allow_in_bindings": 1,
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": ""
+                                },
+                                {
+                                    "key": "field_6708c2b36b174",
+                                    "label": "Page Template",
+                                    "name": "page_template",
+                                    "aria-label": "",
+                                    "type": "select",
+                                    "instructions": "Select a template for the new page.",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "choices": {
+                                        "home-page": "Home",
+                                        "about": "About Us",
+                                        "our-services ": "Our Services ",
+                                        "our-home-advice ": "Our Home Advice ",
+                                        "contact-us": "Contact Us"
+                                    },
+                                    "default_value": false,
+                                    "return_format": "value",
+                                    "multiple": 0,
+                                    "allow_null": 1,
+                                    "allow_in_bindings": 1,
+                                    "ui": 1,
+                                    "ajax": 0,
+                                    "placeholder": "Select a page template"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "key": "field_673ef6939adf6",
+            "label": "Style Guide",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_reset_button",
+            "label": "",
+            "name": "reset_style_guide",
+            "aria-label": "Reset Style Guide to Default Values",
+            "type": "message",
+            "instructions": "Click the button below to reset the style guide to default values. This will remove any custom settings you have applied.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "reset-style-guide-btn",
+                "id": "reset-style-guide-btn"
+            },
+            "new_lines": "wpautop",
+            "message": "<button id='resetButton' class='button' aria-label='Reset Style Guide to Default Values'>Reset Style Guide</button>"
+        },
+        {
+            "key": "field_674042e17e2a8",
+            "label": "Color Settings",
+            "name": "color_settings",
+            "aria-label": "",
+            "type": "group",
+            "instructions": "Define the color scheme for primary, secondary, section background, buttons, button hover, and schedule quote button. Choose colors using the color picker.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "row",
+            "sub_fields": [
+                {
+                    "key": "field_673ef6fd357cc",
+                    "label": "Primary",
+                    "name": "gdi_primary",
+                    "aria-label": "",
+                    "type": "color_picker",
+                    "instructions": "Select the primary color for the theme.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "#FFA000",
+                    "enable_opacity": 0,
+                    "return_format": "string",
+                    "allow_in_bindings": 0
+                },
+                {
+                    "key": "field_673ef729357cd",
+                    "label": "Secondary",
+                    "name": "gdi_secondary",
+                    "aria-label": "",
+                    "type": "color_picker",
+                    "instructions": "Select the secondary color for the theme.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "#00358A",
+                    "enable_opacity": 0,
+                    "return_format": "string",
+                    "allow_in_bindings": 0
+                },
+                {
+                    "key": "field_673ef7c3357d0",
+                    "label": "Site Background Color",
+                    "name": "gdi_site_background_color",
+                    "aria-label": "",
+                    "type": "color_picker",
+                    "instructions": "Set the background color for Site Body.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "#FFFFFF",
+                    "enable_opacity": 0,
+                    "return_format": "string",
+                    "allow_in_bindings": 0
+                },
+                {
+                    "key": "field_673ef769357ce",
+                    "label": "Buttons",
+                    "name": "gdi_buttons",
+                    "aria-label": "",
+                    "type": "color_picker",
+                    "instructions": "Set the color for buttons.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "#FFA000",
+                    "enable_opacity": 0,
+                    "return_format": "string",
+                    "allow_in_bindings": 0
+                },
+                {
+                    "key": "field_673ef799357cf",
+                    "label": "Button Hover",
+                    "name": "gdi_button_hover",
+                    "aria-label": "",
+                    "type": "color_picker",
+                    "instructions": "Set the hover color for buttons.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "#FFA000",
+                    "enable_opacity": 0,
+                    "return_format": "string",
+                    "allow_in_bindings": 0
+                },
+                {
+                    "key": "field_674965ab77546",
+                    "label": "Button Border",
+                    "name": "button_border",
+                    "aria-label": "",
+                    "type": "color_picker",
+                    "instructions": "Set the color for the button border.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "#FFA000",
+                    "enable_opacity": 0,
+                    "return_format": "string",
+                    "allow_in_bindings": 0
+                },
+                {
+                    "key": "field_674965f077548",
+                    "label": "Button Text",
+                    "name": "button_text",
+                    "aria-label": "",
+                    "type": "color_picker",
+                    "instructions": "Set the color for the button text.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "#FFA000",
+                    "enable_opacity": 0,
+                    "return_format": "string",
+                    "allow_in_bindings": 0
+                },
+                {
+                    "key": "field_674965fc77549",
+                    "label": "Button Hover Text",
+                    "name": "button_hover_text",
+                    "aria-label": "",
+                    "type": "color_picker",
+                    "instructions": "Set the hover color for the button text.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "#FFA000",
+                    "enable_opacity": 0,
+                    "return_format": "string",
+                    "allow_in_bindings": 0
+                },
+                {
+                    "key": "field_6745602047aba",
+                    "label": "Schedule Quote Button",
+                    "name": "gdi_schedule_quote_button",
+                    "aria-label": "",
+                    "type": "color_picker",
+                    "instructions": "Set the color for the schedule quote button.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "#FF5000",
+                    "enable_opacity": 0,
+                    "return_format": "string",
+                    "allow_in_bindings": 0
+                },
+                {
+                    "key": "field_674965e177547",
+                    "label": "Schedule Quote Hover Button",
+                    "name": "gdi_schedule_quote_hover_button",
+                    "aria-label": "",
+                    "type": "color_picker",
+                    "instructions": "Set the hover color for the schedule quote button.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "#FF5000",
+                    "enable_opacity": 0,
+                    "return_format": "string",
+                    "allow_in_bindings": 0
+                }
+            ]
+        },
+        {
+            "key": "field_6740454bde1e9",
+            "label": "Font Family Settings",
+            "name": "font_family_settings",
+            "aria-label": "",
+            "type": "group",
+            "instructions": "Configure the fonts used across the site for headers and body text.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "row",
+            "sub_fields": [
+                {
+                    "key": "field_67404589e2e86",
+                    "label": "Header Font",
+                    "name": "header_font",
+                    "aria-label": "",
+                    "type": "select",
+                    "instructions": "Choose the font for headers.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "Sentinel": "Sentinel",
+                        "Graphik": "Graphik"
+                    },
+                    "default_value": "Sentinel",
+                    "return_format": "value",
+                    "multiple": 0,
+                    "allow_null": 0,
+                    "allow_in_bindings": 0,
+                    "ui": 0,
+                    "ajax": 0,
+                    "placeholder": ""
+                },
+                {
+                    "key": "field_6740460ee2e87",
+                    "label": "Body Font",
+                    "name": "body_font",
+                    "aria-label": "",
+                    "type": "select",
+                    "instructions": "Choose the font for body text",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "Sentinel": "Sentinel",
+                        "Graphik": "Graphik"
+                    },
+                    "default_value": "Graphik",
+                    "return_format": "value",
+                    "multiple": 0,
+                    "allow_null": 0,
+                    "allow_in_bindings": 0,
+                    "ui": 0,
+                    "ajax": 0,
+                    "placeholder": ""
+                }
+            ]
+        },
+        {
+            "key": "field_6749661e7754a",
+            "label": "Button Style Settings",
+            "name": "button_style_settings",
+            "aria-label": "",
+            "type": "group",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_6749667a7754c",
+                    "label": "Button Border Style",
+                    "name": "button_border_style",
+                    "aria-label": "",
+                    "type": "button_group",
+                    "instructions": "Select the desired button border style for your design. Choose from Semi-Rounded, Full-Rounded, or Square borders to best match your layout.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "gdi-btn-semi-rounded": "Semi Rounded Border",
+                        "gdi-btn-full-rounded": "Full Rounded Border",
+                        "gdi-btn-square": "Square Border"
+                    },
+                    "default_value": "gdi-btn-square",
+                    "return_format": "value",
+                    "allow_null": 0,
+                    "allow_in_bindings": 0,
+                    "layout": "horizontal"
+                }
+            ]
+        },
+        {
+            "key": "field_673b0e8e01b14",
+            "label": "General Settings",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_671b39f3e6df4",
+            "label": "Select Page for Homepage",
+            "name": "select_page_for_homepage",
+            "aria-label": "",
+            "type": "post_object",
+            "instructions": "Please select the page you want to use as the homepage of your site.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "post_type": [
+                "page"
+            ],
+            "post_status": [
+                "publish"
+            ],
+            "taxonomy": "",
+            "placeholder": "Select a home page",
+            "return_format": "id",
+            "multiple": 0,
+            "allow_null": 1,
+            "allow_in_bindings": 1,
+            "bidirectional": 0,
+            "ui": 1,
+            "bidirectional_target": []
+        },
+        {
+            "key": "field_67346281b31ce",
+            "label": "Timezone",
+            "name": "gdi_timezone",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Select the timezone you want to set for your site. This will affect time-related settings and display across the site.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": [],
+            "default_value": false,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "allow_in_bindings": 0,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": ""
+        },
+        {
+            "key": "field_671b381ba15ab",
+            "label": "Social Media Links",
+            "name": "gdi_social_media_links",
+            "aria-label": "",
+            "type": "group",
+            "instructions": "Please enter the URLs for your social media profiles. These links will allow visitors to connect with you on various platforms.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "row",
+            "sub_fields": [
+                {
+                    "key": "field_671b381ba15ac",
+                    "label": "Facebook URL:",
+                    "name": "gdi_facebook_url",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "https:\/\/www.facebook.com\/GreatDayImprovements\/",
+                    "maxlength": "",
+                    "allow_in_bindings": 0,
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": ""
+                },
+                {
+                    "key": "field_671b390ba15b0",
+                    "label": "LinkedIn URL:",
+                    "name": "gdi_linkedin_url",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "https:\/\/www.linkedin.com\/company\/5067186",
+                    "maxlength": "",
+                    "allow_in_bindings": 0,
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": ""
+                },
+                {
+                    "key": "field_671b38eba15af",
+                    "label": "Instagram URL:",
+                    "name": "gdi_instagram_url",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "allow_in_bindings": 0,
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": ""
+                },
+                {
+                    "key": "field_671b3927a15b1",
+                    "label": "Twitter URL:",
+                    "name": "gdi_twitter_url",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "allow_in_bindings": 0,
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": ""
+                },
+                {
+                    "key": "field_642b3927a25b1",
+                    "label": "Email Newsletter URL:",
+                    "name": "gdi_email_newsletter_url",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "allow_in_bindings": 0,
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": ""
+                }
+            ]
+        },
+        {
+            "key": "field_674802234745a",
+            "label": "Service Locator Settings",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_674806425d454",
+            "label": "SVC Area Classification Tag",
+            "name": "svc_area_classification_tag",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Enter the classification tag for the service area. This value will be used as a parameter (cls) in the svc_area API to define the classification of the service area.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50%",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_674846429d454",
+            "label": "SVC Area Scope",
+            "name": "svc_area_scope",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Provide the scope of the service area. This value will be used as a parameter (scope) in the svc_area API to specify the extent or coverage of the service area.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50%",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_674806465d864",
+            "label": "Hero Banner Description Text",
+            "name": "hero_banner_description_text",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6748025a868bb",
+            "label": "Hide Hero Banner Description",
+            "name": "hide_hero_banner_description",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Select Yes to hide the Hero Banner Description. Select No to display it.",
+            "default_value": 0,
+            "allow_in_bindings": 0,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_6748050d5d85f",
+            "label": "Hide Telephone Button",
+            "name": "hide_telephone_button",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Select Yes to hide the Telephone. Select No to display it.",
+            "default_value": 0,
+            "allow_in_bindings": 0,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_674804a16fd51",
+            "label": "Hide Get A Quote Button",
+            "name": "hide_get_a_quote_button",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Select Yes to hide the Get A Quote Button. Select No to display it.",
+            "default_value": 0,
+            "allow_in_bindings": 0,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_6748087eaec2d",
+            "label": "Hide Review Section",
+            "name": "hide_review_section",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Select Yes to hide the Review Section. Select No to display it.",
+            "default_value": 0,
+            "allow_in_bindings": 0,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_674805605d860",
+            "label": "Hide Visit Website Button",
+            "name": "hide_visit_website_button",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Select Yes to hide the Visit Website Button. Select No to display it.",
+            "default_value": 0,
+            "allow_in_bindings": 0,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_674805bf5d861",
+            "label": "How To Guide Heading Text",
+            "name": "how_to_guide_heading_text",
+            "aria-label": "",
+            "type": "wysiwyg",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "allow_in_bindings": 0,
+            "tabs": "visual",
+            "toolbar": "full",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_674806275d863",
+            "label": "Hide Get More Guides Button",
+            "name": "hide_get_more_guides_button",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Select Yes to hide the Get More Guides Button. Select No to display it.",
+            "default_value": 0,
+            "allow_in_bindings": 0,
+            "ui_on_text": "",
+            "ui_off_text": "",
+            "ui": 1
+        },
+        {
+            "key": "field_674817f6b54af",
+            "label": "Number of Guides to Display",
+            "name": "number_of_guides_to_display",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Enter the number of guides you want to display. This will control how many guides appear on the page or section.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 2,
+            "min": 2,
+            "max": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "step": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_674817b191c1b",
+            "label": "Get More Guides Button URL",
+            "name": "get_more_guides_button_url",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6748590592ffd",
+            "label": "No Results Service Locator Settings",
+            "name": "gdi_no_results_settings",
+            "aria-label": "",
+            "type": "group",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_67485a7092ffe",
+                    "label": "No Result Icon Image",
+                    "name": "no_result_icon_image",
+                    "aria-label": "",
+                    "type": "image",
+                    "instructions": "This is the no result icon image.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "library": "all",
+                    "min_width": "",
+                    "min_height": "",
+                    "min_size": "",
+                    "max_width": "",
+                    "max_height": "",
+                    "max_size": "",
+                    "mime_types": "",
+                    "allow_in_bindings": 0,
+                    "preview_size": "medium"
+                },
+                {
+                    "key": "field_67485af192fff",
+                    "label": "No Result Message Text",
+                    "name": "no_result_message_text",
+                    "aria-label": "",
+                    "type": "wysiwyg",
+                    "instructions": "Input a custom message to be shown when the service locator returns no results. This message will be displayed below the icon, providing the user with additional context or instructions.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "allow_in_bindings": 0,
+                    "tabs": "visual",
+                    "toolbar": "full",
+                    "media_upload": 0,
+                    "delay": 0
+                },
+                {
+                    "key": "field_67485b2c93000",
+                    "label": "Call Now Button URL",
+                    "name": "call_now_button_url",
+                    "aria-label": "",
+                    "type": "link",
+                    "instructions": "Enter the URL for the 'Call Now' action. This link will direct users to the call scheduling page or open the phone app with a pre-dialed number. Ensure the URL is valid.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "allow_in_bindings": 1
+                },
+                {
+                    "key": "field_67485e4ebb3c8",
+                    "label": "Number of Brands to Display in the Slider",
+                    "name": "number_of_brands_to_display_in_the_slider",
+                    "aria-label": "",
+                    "type": "number",
+                    "instructions": "Enter the number of brands you want to display in the brand slider",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": 4,
+                    "min": 2,
+                    "max": "",
+                    "allow_in_bindings": 0,
+                    "placeholder": "",
+                    "step": "",
+                    "prepend": "",
+                    "append": ""
+                }
+            ]
+        },
+        {
+            "key": "field_67079299a2391",
+            "label": "Third Party Configuration",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_670792aea2392",
+            "label": "Scripts in Header",
+            "name": "gdi_scripts_in_header",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Enter Third Party script code to load in the head section on front-end.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": "",
+            "placeholder": "",
+            "new_lines": ""
+        },
+        {
+            "key": "field_670792bfa2393",
+            "label": "Scripts in Footer",
+            "name": "gdi_scripts_in_footer",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Enter Third Party script code to load in the footer section on front-end.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": "",
+            "placeholder": "",
+            "new_lines": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "gdi-settings"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1732864016
+}

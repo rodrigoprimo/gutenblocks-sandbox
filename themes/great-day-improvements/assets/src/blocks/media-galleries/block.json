@@ -1,0 +1,48 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/media-galleries",
+  "version": "0.1.0",
+  "title": "Media Galleries",
+  "category": "great-day-improvements",
+  "icon": "format-gallery",
+  "description": "This block allows users to add cards with an image, title, and description, and associate gallery media using taxonomies.",
+  "keywords": [
+    "Media",
+		"Galleries",
+		"Gallery"
+  ],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+      "bgColor": {
+        "type": "string",
+        "default": ""
+		  },      
+      "titleColor": {
+        "type": "string",
+        "default": ""
+		  },
+      "descriptionColor": {
+        "type": "string",
+        "default": ""
+		  },
+      "cards": {
+        "type": "array",
+        "default": []
+      },
+      "showHeading": {
+        "type": "boolean",
+        "default": true
+      },
+      "htmlAnchor": {
+        "type": "string",
+        "default": ""
+      }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+  "viewScript": [ "file:./view.js" ]
+}

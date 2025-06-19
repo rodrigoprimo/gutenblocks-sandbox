@@ -1,0 +1,26 @@
+{
+    "key": "ui_options_page_670785c42f967",
+    "title": "Site Wizard",
+    "active": true,
+    "menu_order": 0,
+    "page_title": "Site Wizard",
+    "menu_slug": "gdi-settings",
+    "parent_slug": "none",
+    "advanced_configuration": 1,
+    "icon_url": "",
+    "menu_title": "",
+    "position": 4,
+    "redirect": 0,
+    "description": "",
+    "menu_icon": {
+        "type": "dashicons",
+        "value": "dashicons-admin-generic"
+    },
+    "update_button": "Save",
+    "updated_message": "The Site Settings have been saved successfully.",
+    "capability": "switch_themes",
+    "data_storage": "options",
+    "post_id": "",
+    "autoload": 0,
+    "modified": 1731411294
+}

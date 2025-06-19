@@ -1,0 +1,43 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/gdi-categories",
+  "version": "0.1.0",
+  "title": "GDI Categories",
+  "category": "great-day-improvements",
+  "icon": "category",
+  "description": "This block displays the categories of the current post",
+  "keywords": [
+    "GDI",
+		"Categories",
+    "Topics"
+  ],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {      
+      "layout": {
+        "type": "string",
+        "default": ""
+      },
+      "taxonomy": {
+        "type": "string",
+        "default": "category"
+      },
+      "bgColor": {
+        "type": "string",
+        "default": ""
+		  },     
+      "textColor": {
+        "type": "string",
+        "default": ""
+		  },
+      "borderColor": {
+        "type": "string",
+        "default": ""
+		  }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+	"style": "file:./style-index.css"
+}

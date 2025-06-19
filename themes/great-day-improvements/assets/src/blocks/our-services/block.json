@@ -1,0 +1,114 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/our-services",
+  "version": "0.1.0",
+  "title": "Our Services",
+  "category": "great-day-improvements",
+  "icon": "columns",
+  "description": "The service block allows selecting a layout with manual and dynamic options to showcase individual service cards featuring an image, title, and description.",
+  "keywords": [
+    "Our",
+		"Services"
+  ],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+      "sectionId": {
+        "type": "string",
+        "default": ""
+      },
+      "layout": {
+        "type": "string",
+        "default": ""
+      },
+      "mode": {
+        "type": "string",
+        "default": ""
+      },      
+      "selection": {
+        "type": "boolean",
+        "default": false
+      },
+      "orderBy": {
+        "type": "string",
+        "default": "date_desc"
+      },
+      "postLimit": {
+        "type": "number",
+        "default": 6
+      },
+      "contentType":{ 
+        "type": "string",
+        "default": "services"
+      },
+      "enableTitleArrow": {
+        "type": "boolean",
+        "default": true
+		  },
+      "bgColor": {
+        "type": "string",
+        "default": ""
+		  },
+      "headingColor": {
+        "type": "string",
+        "default": ""
+		  },
+      "subHeadingColor": {
+        "type": "string",
+        "default": ""
+		  },
+      "titleColor": {
+        "type": "string",
+        "default": ""
+		  },
+      "descriptionColor": {
+        "type": "string",
+        "default": ""
+		  },
+      "columns": {
+        "type": "number",
+        "default": 2
+      },
+      "heading": {
+        "type": "string",
+        "default": ""
+      },
+      "subHeading": {
+        "type": "string",
+        "default": ""
+      },
+      "cards": {
+        "type": "array",
+        "default": []
+      },
+      "showHeading": {
+        "type": "boolean",
+        "default": true
+      },
+      "showSubHeading": {
+        "type": "boolean",
+        "default": true
+      },
+      "headingAlign": {
+        "type": "string",
+        "default": "center"
+      },
+      "subHeadingAlign": {
+        "type": "string",
+        "default": "center"
+      },
+      "htmlAnchor": {
+        "type": "string",
+        "default": ""
+      },
+      "linkIconColor": {
+        "type": "string",
+        "default": ""
+      }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+	"style": "file:./style-index.css"
+}

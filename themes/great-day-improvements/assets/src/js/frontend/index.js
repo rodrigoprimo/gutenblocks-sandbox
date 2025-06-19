@@ -1,0 +1,2 @@
+// Javascript
+import './header';

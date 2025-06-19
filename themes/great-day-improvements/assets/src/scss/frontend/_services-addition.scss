@@ -1,0 +1,161 @@
+@use '../abstracts';
+
+.gdi-indivdual-service-with-image-cnt {
+    margin-bottom: 120px;
+    @include abstracts.media-breakpoint ( max-1199 ) {
+        margin-bottom: 80px;
+    }
+    @include abstracts.media-breakpoint ( max-991 ) {
+        margin-bottom: 60px;
+    }
+    @include abstracts.media-breakpoint ( max-767 ) {
+        margin-bottom: 40px;
+    }
+    &.has_bg_color{
+        background-color: var(--wp--preset--color--secondary);
+        padding: 120px 0;
+        @include abstracts.media-breakpoint ( max-1199 ) {
+            padding: 80px 0;
+        }
+        @include abstracts.media-breakpoint ( max-991 ) {
+            padding: 60px 0;
+        }
+        @include abstracts.media-breakpoint ( max-767 ) {
+            padding: 40px 0;
+        }
+        .gdi-indivdual-service-with-image-cnt__heading{
+            h2, p{
+                color: var(--wp--preset--color--white);
+            }
+
+            p {
+                margin-bottom: 48px;
+                max-width: 50%;
+
+                @include abstracts.media-breakpoint ( max-767 ) {
+                    margin-bottom: 35px;
+                    max-width: 100%;
+                }
+            }
+        }
+    }
+    .gdi-indivdual-service-with-image-cnt__heading {
+        p {
+            margin-bottom: 48px;
+            max-width: 50%;
+
+            @include abstracts.media-breakpoint ( max-767 ) {
+                margin-bottom: 35px;
+                max-width: 100%;
+            }
+        }
+    }
+    .gdi-indivdual-service-with-image-cnt__inner {
+        text-align: left;
+    }
+    .gdi-indivdual-service-with-image-cnt__image {
+        img {
+            border-radius: 5px;
+        }
+    }
+}
+
+
+// About Us page brand Slider CSS Start
+
+// .gdi-about-brands--slider {
+//     margin-bottom: 120px;
+//     @include abstracts.media-breakpoint ( max-1199 ) {
+//         margin-bottom: 80px;
+//     }
+//     @include abstracts.media-breakpoint ( max-991 ) {
+//         margin-bottom: 60px;
+//     }
+//     @include abstracts.media-breakpoint ( max-767 ) {
+//         margin-bottom: 40px;
+//     }
+//     &.has_bg_color{
+//         background-color: var(--wp--preset--color--lightgray);
+//         padding: 120px 0;
+//         @include abstracts.media-breakpoint ( max-1199 ) {
+//             padding: 80px 0;
+//         }
+//         @include abstracts.media-breakpoint ( max-991 ) {
+//             padding: 60px 0;
+//         }
+//         @include abstracts.media-breakpoint ( max-767 ) {
+//             padding: 40px 0;
+//         }
+//     }
+
+//     .section-heading{
+//         text-align: center;
+//     }
+
+//     .gdi-about-brands--slider__item {
+//         display: flex;
+//         flex-wrap: nowrap;
+//         gap: calc(clamp(3.125rem, 6.51vw + 0rem, 7.813rem));
+//         @include abstracts.media-breakpoint ( max-767 ) {
+//             gap: 35px;
+//         }
+
+//         .gdi-about-brands--slider__left-col {
+//             flex-basis: 50%;
+
+//             .brand-image {
+//                 margin-bottom: 48px;
+
+//                 @include abstracts.media-breakpoint ( max-767 ) {
+//                    text-align: center;
+//                    margin-bottom: 35px;
+//                    img{
+//                         margin-left: auto;
+//                         margin-right: auto;
+//                    }
+//                 }
+//             }
+//             h2{
+//                 font-size: clamp(1.438rem, 1.731vw + 1.048rem, 3.125rem);
+//             }
+//             .gdi-about-brands--slider-btn {
+//                 max-width: 370px;
+//                 margin-top: 48px;
+//                 .btn-main {
+//                     background-color: var(--wp--preset--color--primary);
+//                     width: 100%;
+//                     font-weight: 600;
+//                 }
+//                 @include abstracts.media-breakpoint ( max-767 ) {
+//                     margin-left: auto;
+//                     margin-right: auto;
+//                     margin-top: 35px;
+//                 }
+//             }
+//             @include abstracts.media-breakpoint ( max-767 ) {
+//                flex-basis: 100%;
+
+//                h2 {
+//                 text-align: center;
+//                }
+//             }
+
+//         }
+
+//         .gdi-about-brands--slider__right-col {
+//             flex-basis: 50%;
+
+//             @include abstracts.media-breakpoint ( max-767 ) {
+//                 flex-basis: 100%;
+//              }
+//         }
+
+//         @include abstracts.media-breakpoint ( max-767 ) {
+//            flex-wrap: wrap;
+//          }
+//     }
+
+//     .slick-list{
+//         padding-bottom: 15px;
+//     }
+// }

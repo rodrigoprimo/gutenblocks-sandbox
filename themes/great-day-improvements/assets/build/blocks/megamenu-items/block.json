@@ -1,0 +1,47 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/megamenu-items",
+  "version": "0.1.0",
+  "title": "Megamenu Links",
+  "category": "great-day-improvements",
+  "icon": "admin-links",
+  "description": "Mega Menu Links for the Site Header",
+  "keywords": [
+    "tabs",
+    "Mega Menu",
+    "Menu",
+    "Great Day Improvements"
+  ],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+    "tabs": {
+      "type": "array",
+      "default": []
+    },
+    "tabsCount": {
+      "type": "number",
+      "default": 1
+    },
+    "blockID": {
+      "type": "string",
+      "default": ""
+    },
+    "selectedTab": {
+      "type": "number",
+      "default": 0
+    },
+    "bgColor": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": [
+    "file:./view.js"
+  ]
+}

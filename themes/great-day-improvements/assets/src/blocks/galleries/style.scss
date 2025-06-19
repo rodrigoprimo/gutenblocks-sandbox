@@ -1,0 +1,229 @@
+@use '../../scss/abstracts';
+.gdi_gallery {
+    margin: 30px 0;
+    .gdi_gallery__item-inner {
+        height: 100%;
+        width: 100%;
+        .gdi_gallery__media {
+            height: 100%;
+            width: 100%;
+            position: relative;
+            &:hover {
+                cursor: pointer;
+                .gdi_gallery__video-btn {
+                    &.is_playing {
+                        visibility: visible;
+                    }
+                }
+            }
+
+            .gdi_gallery__video-btn {
+                border: 0;
+                border-radius: 0;
+                color: abstracts.$white-theme-color;
+                cursor: pointer;
+                font-size: 22px;
+                height: 40.05px;
+                left: 50%;
+                padding: 0;
+                position: absolute;
+                top: 50%;
+                transform: translate(-50%, -50%);
+                width: 40px;
+                z-index: 3;
+                color: #000;
+                background: URL('~/src/blocks/galleries/ic-play.svg') no-repeat center;
+                background-size: 40px;
+
+                &.is_playing {
+                    background-image: URL('~/src/blocks/galleries/ic-pause.svg');
+                    background-size: 15px;
+                }
+                @media (min-width: 768px) {
+                    font-size: 36px;
+                    height: 45px;
+                    width: 70px;
+                }
+            }
+
+            img, video, iframe {
+                height: 100%;
+                left: 0;
+                object-fit: cover;
+                object-position: center;
+                top: 0;
+                width: 100%;
+            }
+        }
+    }
+
+    .gdi_gallery__main {
+        // Grid layout
+        &.layout-1 {
+            display: grid;
+            gap: 10px;
+            grid-template: 
+                'mediaOne mediaTwo'
+                'mediaOne mediaTwo'
+                'mediaThree mediaFour'
+            ;
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: repeat(3, 1fr);
+            .gdi_gallery__item {
+                &:nth-child(1) {
+                    grid-area: mediaOne;
+                }
+
+                &:nth-child(2) {
+                    grid-area: mediaTwo;
+                }
+
+                &:nth-child(3) {
+                    grid-area: mediaThree;
+                }
+
+                &:nth-child(4) {
+                    grid-area: mediaFour;
+                }
+            }
+
+            @media ( min-width: 768px ) {
+                grid-template: 
+                    'mediaOne mediaTwo mediaThree'
+                    'mediaOne mediaTwo mediaFour'
+                ;
+                grid-template-columns: repeat(3, 1fr);
+                grid-template-rows: repeat(2, 1fr);
+            }
+        }
+    }
+
+    // gallery modal
+    .gallery_modal__container {
+        align-items: center;
+        background-color: rgba($color: #000, $alpha: .95);
+        color: #ffffff;
+        display: flex;
+        height: 100%;
+        justify-content: center;
+        left: 0;
+        opacity: 0;
+        position: fixed;
+        top: 0;
+        transition: all 250ms ease-in-out;
+        visibility: hidden;
+        width: 100%;
+        z-index: 1000;
+        &.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .gallery_modal__wrapper {
+            max-height: 100vh;
+            padding: 50px 0;
+            position: relative;
+
+            .gallery_modal__close {
+                background: none;
+                border: 0;
+                cursor: pointer;
+                padding: 10px;
+                display: block;
+                margin-left: auto;
+            }
+
+            .gallery_modal__nav {
+                align-items: center;
+                display: flex;
+                justify-content: right;
+                padding: 0;
+                button {
+                    background: none;
+                    border: 0;
+                    color: #ffffff;
+                    cursor: pointer;
+                    font-size: 20px;
+                    padding: 10px ;
+                    button:focus {
+                        color: #adadad;
+                    }
+
+                    &.disabled {
+                        opacity: .3;
+                        pointer-events: none;
+                    }
+                }
+
+                .gallery_modal__count {
+                    margin: 2px 20px 0 20px;
+                }
+
+                span {
+                    font-size: 16px;
+                    font-weight: 400;
+                }
+            }
+
+            .gallery_modal__body {
+                .gallery_modal__content {
+                    display: none;
+                    text-align: center;
+                    max-height: calc(100vh - 100px);
+                    img, iframe, video {
+                        max-height: calc(100vh - 200px);
+                        width: auto;
+                    }
+
+                    span {
+                        display: block;
+                        text-align: center;
+                        margin: 5px 0;
+                        padding: 0 15px;
+                        line-height: 1.3;
+                        @media (max-width: 767px) {
+                            font-size: 14px;
+                        }
+                    }
+
+                    &.active {
+                        display: block;
+                    }
+                }
+
+                .gdi_gallery__video-btn {
+                    border: 0;
+                    color: abstracts.$white-theme-color;
+                    cursor: pointer;
+                    font-size: 22px;
+                    height: 45px;
+                    left: 50%;
+                    padding: 0;
+                    position: absolute;
+                    top: 50%;
+                    transform: translate(-50%, -50%);
+                    width: 60px;
+                    z-index: 3;
+                    color: #000;
+                    background: URL('~/src/blocks/galleries/ic-play.svg') no-repeat center;
+                    background-size: 40px;
+
+                    &.is_playing {
+                        background-image: URL('~/src/blocks/galleries/ic-pause.svg');
+                        background-size: 15px;
+                    }
+
+                    @media (min-width: 767px) {
+                        font-size: 36px;
+                        height: 45px;
+                        width: 60px;
+                    }
+                }
+
+                .gdi_gallery__video-btn:hover {
+                    opacity: 1;
+                }
+            }
+        }
+    }
+}

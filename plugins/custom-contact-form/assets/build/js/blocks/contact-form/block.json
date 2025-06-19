@@ -1,0 +1,23 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 2,
+  "name": "custom-contact-form/contact-form",
+  "version": "0.1.0",
+  "title": "Contact Form",
+  "category": "common",
+  "icon": "feedback",
+  "attributes": {
+    "form_id": {
+      "type": "string",
+      "default": "0"
+    }
+  },
+  "description": "React Contact form",
+  "supports": {
+    "html": false
+  },
+  "textdomain": "contact-form",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

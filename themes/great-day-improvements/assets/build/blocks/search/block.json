@@ -1,0 +1,29 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/search",
+  "version": "0.1.0",
+  "apiVersion": 3,
+  "title": "Search Block",
+  "category": "great-day-improvements",
+  "icon": "search great-day-improvements-block-icon",
+  "description": "Block to display search results",
+  "keywords": [
+    "search",
+    "find",
+    "great-day-improvements"
+  ],
+  "supports": {
+    "html": false
+  },
+  "example": {},
+  "textdomain": "great-day-improvements",
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

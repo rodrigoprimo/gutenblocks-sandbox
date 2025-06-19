@@ -1,0 +1,72 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/history-timeline",
+  "version": "0.1.0",
+  "title": "History Timeline",
+  "category": "great-day-improvements",
+  "icon": "clock",
+  "description": "A block for creating a visually engaging history timeline with customizable entries.",
+  "keywords": [
+    "timeline",
+    "history",
+    "events"
+  ],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "default": ""
+    },
+    "boxBgColor": {
+      "type": "string",
+      "default": "var(--wp--preset--color--lightgray)"
+    },
+    "headingColor": {
+      "type": "string",
+      "default": ""
+    },
+    "showHeading": {
+      "type": "boolean",
+      "default": true
+    },
+    "yearCard": {
+      "type": "array",
+      "default": []
+    },
+    "descColor": {
+      "type": "string",
+      "default": ""
+    },
+    "titleColor": {
+      "type": "string",
+      "default": ""
+    },
+    "titleActiveColor": {
+      "type": "string",
+      "default": ""
+    },
+    "bulletsColor": {
+      "type": "string",
+      "default": ""
+    },
+    "bulletsActiveColor": {
+      "type": "string",
+      "default": ""
+    },
+    "htmlAnchor": {
+      "type": "string",
+      "default": ""
+    },
+    "iconColor": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js"
+}

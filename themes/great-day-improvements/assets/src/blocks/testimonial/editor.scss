@@ -1,0 +1,52 @@
+@use '../../scss/abstracts';
+.testimonial-grid-wrapper {
+    margin-bottom: 120px;
+    &.has_bg_color{
+        padding: 120px 0;
+        @include abstracts.media-breakpoint ( max-1199 ) {
+            padding: 80px 0;
+        }
+        @include abstracts.media-breakpoint ( max-991 ) {
+            padding: 60px 0;
+        }
+        @include abstracts.media-breakpoint ( max-767 ) {
+            padding: 40px 0;
+        }
+    }
+    .testimonial-grid-wrapper{
+        margin-bottom: 0;
+        &.has_bg_color{
+            padding: 0;
+        }
+        .testimonials-slider-header {
+            display: none;
+        }
+    }
+
+    //Loader
+    .review-editor-loader {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        span {
+            border: 5px solid var(--wp--preset--color--slategray);
+            border-radius: 50%;
+            border-top: 5px solid var(--wp--preset--color--primary);
+            width: 40px;
+            height: 40px;
+            -webkit-animation: spin 1s linear infinite; /* Safari */
+            animation: spin 1s linear infinite;
+            font-size: 0;
+        }
+    }
+}
+
+@-webkit-keyframes spin {
+    0% { -webkit-transform: rotate(0deg); }
+    100% { -webkit-transform: rotate(360deg); }
+}
+      
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}

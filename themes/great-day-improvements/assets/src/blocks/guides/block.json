@@ -1,0 +1,68 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"name": "great-day-improvements/guides",
+	"version": "0.1.0",
+	"apiVersion": 3,
+	"title": "Guides",
+	"category": "great-day-improvements",
+	"icon": "dashicons dashicons-groups great-day-improvements-block-icon",
+	"description": "The guides block includes Media & Content.",
+	"keywords": ["Media", "Text", "repeater"],
+	"supports": {
+		"html": false
+	},
+	"textdomain": "great-day-improvements",
+	"attributes": {
+		"blockID": {
+			"type": "string",
+			"default": ""
+		},
+		"heading": {
+			"type": "string",
+			"default": ""
+		},
+		"listItems": {
+			"type": "array",
+			"default": []
+		},
+		"showHeading": {
+			"type": "boolean",
+			"default": true
+		},
+		"showNumbers": {
+			"type": "boolean",
+			"default": true
+		},
+		"showDesc": {
+			"type": "boolean",
+			"default": true
+		},
+		"bgColor": {
+			"type": "string",
+			"default": ""
+		},
+		"headingColor": {
+			"type": "string",
+			"default": ""
+		},
+		"descColor": {
+			"type": "string",
+			"default": ""
+		},
+		"separatorColor": {
+			"type": "string",
+			"default": ""
+		},
+		"numberColor": {
+			"type": "string",
+			"default": ""
+		},
+		"numberBgColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css"
+}

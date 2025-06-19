@@ -1,0 +1,80 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/why-choose-us",
+  "version": "0.1.0",
+  "apiVersion": 3,
+  "title": "Why Choose Us with Images",
+  "category": "great-day-improvements",
+  "icon": "dashicons dashicons-embed-photo",
+  "description": "The Why choose us block includes Media, Title, Content.",
+  "keywords": [
+    "Why choose us",
+    "repeater"
+  ],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+    "blockID": {
+      "type": "string",
+      "default": ""
+    },
+    "sectionTitle": {
+      "type": "string",
+      "default": ""
+    },
+    "listItems": {
+      "type": "array",
+      "default": []
+    },
+    "showTitle": {
+      "type": "boolean",
+      "default": true
+    },
+    "imageID": {
+      "type": "number",
+      "default": ""
+    },
+    "imageURL": {
+      "type": "string",
+      "default": ""
+    },
+    "imageAlt": {
+      "type": "string",
+      "default": ""
+    },
+    "imageWidth": {
+      "type": "number",
+      "default": ""
+    },
+    "imageHeight": {
+      "type": "number",
+      "default": ""
+    },
+    "bgColor": {
+      "type": "string",
+      "default": ""
+    },
+    "headingColor": {
+      "type": "string",
+      "default": ""
+    },
+    "titleColor": {
+      "type": "string",
+      "default": ""
+    },
+    "descColor": {
+      "type": "string",
+      "default": ""
+    },
+    "htmlAnchor": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js"
+}

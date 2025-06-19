@@ -1,0 +1,128 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/guide-cards",
+  "version": "0.1.0",
+  "title": "Guide Cards",
+  "category": "great-day-improvements",
+  "icon": "book-alt",
+  "description": "Display visually engaging cards for 'How-To Guides' with customizable title and media.",
+  "keywords": [
+    "how-to",
+    "guides",
+    "tutorial",
+    "instructional",
+    "cards"
+  ],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "default": ""
+    },
+    "description": {
+      "type": "string",
+      "default": ""
+    },
+    "showHeading": {
+      "type": "boolean",
+      "default": true
+    },
+    "showDescription": {
+      "type": "boolean",
+      "default": true
+    },
+    "videos": {
+      "type": "array",
+      "default": []
+    },
+    "bgColor": {
+      "type": "string",
+      "default": ""
+    },
+    "headingColor": {
+      "type": "string",
+      "default": ""
+    },
+    "descColor": {
+      "type": "string",
+      "default": ""
+    },
+    "isVideoEnabled": {
+      "type": "boolean",
+      "default": false
+    },
+    "thumbnailID": {
+      "type": "number",
+      "default": 0
+    },
+    "thumbnailURL": {
+      "type": "string",
+      "default": ""
+    },
+    "mediaID": {
+      "type": "number",
+      "default": 0
+    },
+    "mediaURL": {
+      "type": "string",
+      "default": ""
+    },
+    "mediaMime": {
+      "type": "string",
+      "default": ""
+    },
+    "mediaType": {
+      "type": "string",
+      "default": ""
+    },
+    "mediaAlt": {
+      "type": "string",
+      "default": ""
+    },
+    "mediaWidth": {
+      "type": "number",
+      "default": ""
+    },
+    "mediaHeight": {
+      "type": "number",
+      "default": ""
+    },
+    "videoEmbedURL": {
+      "type": "string",
+      "default": ""
+    },
+    "videoBoxbgColor": {
+      "type": "string",
+      "default": ""
+    },
+    "videoTitleColor": {
+      "type": "string",
+      "default": ""
+    },
+    "guideTitleColor": {
+      "type": "string",
+      "default": ""
+    },
+    "guideCardbgColor": {
+      "type": "string",
+      "default": ""
+    },
+    "guideTitleBorderColor": {
+      "type": "string",
+      "default": ""
+    },
+    "htmlAnchor": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "viewScript": [
+    "file:./view.js"
+  ],
+  "style": "file:./style-index.css"
+}

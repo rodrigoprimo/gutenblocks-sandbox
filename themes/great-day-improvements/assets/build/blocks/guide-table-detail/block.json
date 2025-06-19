@@ -1,0 +1,51 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/guide-table-detail",
+  "version": "0.1.0",
+  "title": "Guide Table Detail",
+  "category": "great-day-improvements",
+  "icon": "media-interactive",
+  "description": "Block used to display Skill Table in guide details.",
+  "keywords": [],
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "skills_label": {
+      "type": "string",
+      "default": "Skill"
+    },
+    "skills": {
+      "type": "number",
+      "default": 2
+    },
+    "skills_balance": {
+      "type": "number",
+      "default": 3
+    },
+    "description": {
+      "type": "string",
+      "default": ""
+    },
+    "cost_label": {
+      "type": "string",
+      "default": "Cost"
+    },
+    "cost": {
+      "type": "string",
+      "default": "$100"
+    },
+    "estimated_time_label": {
+      "type": "string",
+      "default": "Estimated Label"
+    },
+    "estimated_time": {
+      "type": "string",
+      "default": "3 Hours"
+    }
+  },
+  "textdomain": "great-day-improvements",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

@@ -1,0 +1,124 @@
+@use "../../scss/abstracts";
+
+.gdi-press-release--slider{
+    overflow: hidden;
+    position: relative;
+    border-bottom: 12px solid var(--wp--preset--color--primary);
+    margin-bottom: var(--wp--custom--spacing--large-desktop);
+    @include abstracts.media-breakpoint ( max-1199 ) {
+        margin-bottom: var(--wp--custom--spacing--desktop);
+    }
+    @include abstracts.media-breakpoint ( max-991 ) {
+        margin-bottom: var(--wp--custom--spacing--tablet);
+    }
+    @include abstracts.media-breakpoint ( max-767 ) {
+        margin-bottom: var(--wp--custom--spacing--mobile);
+    }
+
+    .gdi-press-release--slider__items{
+        margin-bottom: 0 !important;
+
+        .press-release--slider__item{
+            position: relative;
+            height: inherit;
+            img{
+                display: block;
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                position: absolute;
+                left: 0;
+                top: 0;
+            }
+            .item-content__details{
+                // position: absolute;
+                // left: 0;
+                // top: 0;
+                // width: 100%;
+                position: relative;
+                height: 100%;
+                background: rgb(0 0 0 / 55%);
+                padding: 95px 0;
+                min-height: 430px;
+                @include abstracts.media-breakpoint ( max-991 ) {
+                    padding: 50px 0;
+                }
+                @include abstracts.media-breakpoint ( max-767 ) {
+                    padding: 35px 0;
+                }
+                .container{
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    gap: 35px;
+                    height: 100%;
+                    align-items: flex-start;
+                }
+                .release-cat{
+                    color: var(--wp--preset--color--white);
+                    text-transform: uppercase;
+                    display: block;
+                    font-size: clamp(1rem, 1.292vw + 0.2rem, 1.75rem);
+                    font-weight: 500;
+                    letter-spacing: 0.1em;
+
+                }
+                .banner-heading{
+                    margin: 0;
+                    color: var(--wp--preset--color--white);
+                    font-size: clamp(1.875rem, 4.844vw - 1.125rem, 4.688rem);
+                    line-height: 1.2;
+                }
+                p{
+                    margin: 0;
+                    color: var(--wp--preset--color--white);
+                }
+            }
+        }
+
+        .slick-track{
+            display: flex;
+        }
+
+        &:not(.slick-initialized){
+            .press-release--slider__item{
+                &:not(:first-child){
+                    display: none;
+                }
+            }
+        }
+
+        .slick-arrow{
+            z-index: 9;
+            &:before{
+                filter: brightness(0) invert(1);
+            }
+            &.slick-prev{
+                left: 30px;
+            }
+            &.slick-next{
+                right: 30px;
+            }
+
+            @include abstracts.media-breakpoint ( max-1199 ) {
+                &.slick-prev{
+                    left: 10px;
+                }
+                &.slick-next{
+                    right: 10px;
+                }
+            }
+        }
+
+        .slick-dots{
+            bottom: 25px;
+            li {
+                button {
+                    &:before{
+                        background-color: var(--wp--preset--color--white);
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,199 @@
+@use '../../scss/abstracts';
+
+.gallery-grid-wrapper {
+    margin-bottom: var(--wp--custom--spacing--large-desktop);
+    @include abstracts.media-breakpoint ( max-1199 ) {
+        margin-bottom: var(--wp--custom--spacing--desktop);
+    }
+    @include abstracts.media-breakpoint ( max-991 ) {
+        margin-bottom: var(--wp--custom--spacing--tablet);
+    }
+    @include abstracts.media-breakpoint ( max-767 ) {
+        margin-bottom: var(--wp--custom--spacing--mobile);
+    }
+
+    &.has_bg_color{
+        padding: var(--wp--custom--spacing--large-desktop) 0;
+        @include abstracts.media-breakpoint ( max-1199 ) {
+            padding: var(--wp--custom--spacing--desktop) 0;
+        }
+        @include abstracts.media-breakpoint ( max-991 ) {
+            padding: var(--wp--custom--spacing--tablet) 0;
+        }
+        @include abstracts.media-breakpoint ( max-767 ) {
+            padding: var(--wp--custom--spacing--mobile) 0;
+        }
+    }
+
+    .gallery-grid__inner {
+        display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		gap: 30px;
+		margin: 0 auto;
+        grid-row-gap: 48px;
+        cursor: pointer;
+
+        @include abstracts.media-breakpoint(max-767) {
+			grid-template-columns: repeat(1, 1fr);
+		}
+
+        .gallery-item__wrap {
+            position: relative;
+            border-radius: 5px;
+            overflow: hidden;
+            .gallery-grid__image {
+                position: relative;
+                padding-top: 100%;
+                overflow: hidden;
+                img {
+                    width: 100%;
+                    height: 100%;
+                    -o-object-fit: cover;
+                    object-fit: cover;
+                    position: absolute;
+                    left: 0;
+                    top: 0;
+                }
+            }
+            .gallery-grid__content-box{
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                height: 100%;
+                background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, #000000 160%);
+                display: flex;
+                flex-direction: column;
+                justify-content: flex-end;
+                padding: 100px 70px;
+                @include abstracts.media-breakpoint ( max-1199 ) {
+                    padding: 70px 50px;
+                }
+                @include abstracts.media-breakpoint ( max-991 ) {
+                    padding: 50px 30px;
+                }
+                @include abstracts.media-breakpoint ( max-767 ) {
+                    padding: 22px 15px;
+                }
+                .gallery-grid__content-box-title{
+                    h2{
+                        margin-bottom: 35px;
+                        @include abstracts.media-breakpoint ( max-991 ) {
+                            margin-bottom: 20px;
+                        }
+                        @include abstracts.media-breakpoint ( max-767 ) {
+                            margin-bottom: 15px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .gallery-popup{
+        //display: none;
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 100vw;
+        height: 100vh;
+        background-color: rgb(255 255 255 / 90%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 999;
+        transform: scale(0.7);
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transition: transform .2s, opacity .3s, visibility .3s;
+        &.active{
+            //display: flex;
+            transform: scale(1);
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+        }
+
+        .gallery-popup-content-wrapper{
+            width: 1280px;
+            max-width: calc(100% - 60px);
+            display: flex;
+            flex-direction: column;
+            //background-color: var(--wp--preset--color--white);
+            position: relative;
+
+            .gallery-popup-top{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                gap: 15px;
+                margin-bottom: 48px;
+                padding-top: 30px;
+                h2{
+                    margin: 0;
+                }
+                .close{
+                    //position: absolute;
+                    right: 15px;
+                    top: 15px;
+                    width: 15px;
+                    height: 15px;
+                    display: block;
+                    background-image: URL('~/src/blocks/media-galleries/close-icon-black.svg');
+                    background-size: contain;
+                    cursor: pointer;
+                    filter: brightness(0);
+                }
+            }
+
+            .gallery-popup-content{
+                .gallery-main__slider{
+                    margin-bottom: 20px;
+                    .slick-track{
+                        display: flex;
+                    }
+                    .main-slid__item{
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        height: inherit;
+                        img{
+                            width: auto;
+                            height: auto;
+                            object-fit: contain;
+                            max-width: 100%;
+                            max-height: calc(100vh - 310px);
+                            margin: 0 auto;
+                            display: block;
+                            @media only screen and (max-height: 700px) {
+                                max-height: calc(100vh - 260px);
+                            }
+                        }
+                    }
+                }
+
+                .gallery-thumb__slider{
+                    .thumb-item{
+                        width: 150px;
+                        height: 150px;
+                        margin-right: 20px;
+                        @media only screen and (max-height: 700px) {
+                            width: 100px;
+                            height: 100px;
+                        }
+                        img{
+                            width: 100%;
+                            height: 100%;
+                            object-fit: cover;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+body:has(.gallery-popup.active){
+    overflow: hidden;
+}

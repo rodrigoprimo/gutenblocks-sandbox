@@ -1,0 +1,81 @@
+@use "../../scss/abstracts";
+
+.media-with-text-grid-section{
+    margin-bottom: var(--wp--custom--spacing--large-desktop);
+    @include abstracts.media-breakpoint ( max-1199 ) {
+        margin-bottom: var(--wp--custom--spacing--desktop);
+    }
+    @include abstracts.media-breakpoint ( max-991 ) {
+        margin-bottom: var(--wp--custom--spacing--tablet);
+    }
+    @include abstracts.media-breakpoint ( max-767 ) {
+        margin-bottom: var(--wp--custom--spacing--mobile);
+    }
+    &.has_bg_color{
+        padding: var(--wp--custom--spacing--large-desktop) 0;
+        @include abstracts.media-breakpoint ( max-1199 ) {
+            padding: var(--wp--custom--spacing--desktop) 0;
+        }
+        @include abstracts.media-breakpoint ( max-991 ) {
+            padding: var(--wp--custom--spacing--tablet) 0;
+        }
+        @include abstracts.media-breakpoint ( max-767 ) {
+            padding: var(--wp--custom--spacing--mobile) 0;
+        }
+    }
+    .section-heading{
+        text-align: center;
+    }
+    .section-sub-heading{
+        text-align: center;
+        margin: 0 0 48px 0;
+        @include abstracts.media-breakpoint ( max-767 ) {
+            text-align: left;
+            margin: 0 0 35px 0;
+        }
+    }
+    .items{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 48px;
+        @include abstracts.media-breakpoint ( max-767 ) {
+            grid-template-columns: repeat(1, 1fr);
+            gap: 35px;
+        }
+        .item{
+            display: flex;
+            gap: 48px;
+            @include abstracts.media-breakpoint ( max-767 ) {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .item-image{
+                width: 32%;
+                @include abstracts.media-breakpoint ( max-767 ) {
+                    width: 100%;
+                }
+                img{
+                    display: block;
+                    @include abstracts.media-breakpoint ( max-767 ) {
+                        width: 50%;
+                        min-width: 184px;
+                        margin: 0 auto;
+                    }
+                }
+            }
+            .item-content{
+                width: calc(68% - 48px);
+                align-self: center;
+                h3{
+                    margin: 0 0 15px 0;
+                }
+                @include abstracts.media-breakpoint ( max-767 ) {
+                    width: 100%;
+                    h3{
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,133 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/testimonial",
+  "version": "0.1.0",
+  "title": "Testimonial",
+  "category": "great-day-improvements",
+  "icon": "testimonial",
+  "description": "Testimonials Slider Block Includes Testimonials of people in slider format",
+  "keywords": [],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+    "blockID": {
+      "type": "string",
+      "default": ""
+    },
+    "sourceType": {
+      "type": "string",
+      "default": "allReviews"
+    },
+    "descriptionColor": {
+      "type": "string",
+      "default": ""
+    },
+    "authorColor": {
+      "type": "string",
+      "default": ""
+    },
+    "autoPlay": {
+      "type": "boolean",
+      "default": true
+    },
+    "arrows": {
+      "type": "boolean",
+      "default": true
+    },
+    "dots": {
+      "type": "boolean",
+      "default": true
+    },
+    "heading": {
+      "type": "string",
+      "default": ""
+    },
+    "headingColor": {
+      "type": "string",
+      "default": ""
+    },
+    "subheadingColor": {
+      "type": "string",
+      "default": ""
+    },
+    "boxBgColor": {
+      "type": "string",
+      "default": ""
+    },
+    "authorDescriptionColor": {
+      "type": "string",
+      "default": ""
+    },
+    "viewReviewLinkColor": {
+      "type": "string",
+      "default": ""
+    },
+    "currentSlideIndex": {
+      "type": "string",
+      "default": ""
+    },
+    "headingVisibility": {
+      "type": "boolean",
+      "default": true
+    },
+    "layout": {
+      "type": "string",
+      "default": "layout-1"
+    },
+    "slideToShow": {
+      "type": "number",
+      "default": 4
+    },
+    "reviewsPerPage": {
+      "type": "number",
+      "default": 10
+    },
+    "ratingRange": {
+      "type": "array",
+      "default": [
+        4,
+        5
+      ],
+      "items": {
+        "type": "number"
+      }
+    },
+    "service": {
+      "type": "object",
+      "default": {
+        "value": null,
+        "label": null
+      }
+    },
+    "brand": {
+      "type": "object",
+      "default": {
+        "value": null,
+        "label": null
+      }
+    },
+    "location": {
+      "type": "object",
+      "default": {
+        "value": null,
+        "label": null
+      }
+    },
+    "iconColor": {
+      "type": "string",
+      "default": ""
+    },
+    "linkIconColor": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": [
+    "file:./view.js"
+  ]
+}

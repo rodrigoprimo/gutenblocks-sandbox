@@ -1,0 +1,77 @@
+@use '../../scss/abstracts';
+
+.media-with-text {
+    .media-with-text__inner {
+        &.flex-direction-row-reverse {
+            flex-direction: row-reverse;
+        }
+        .media-with-text__content {
+            flex-basis: 40%;
+            padding: 60px;
+        }
+        .media-with-text__media {
+            flex-basis: 60%;
+            text-align: center;
+            background-color: var(--wp--preset--color--lightgray);
+            padding-bottom: 0;
+
+            .media-with-text__image {
+                min-height: 320px;
+                position: relative;
+
+                img.media-with-text__img {
+                    position: relative;
+                }
+            }
+
+            .media-with-text__video {
+                position: relative;
+                height: 100%;
+                min-height: 320px;
+
+                &:not(:has(.media-with-text__video-iframe)) {
+                    padding-bottom: 55%;
+                }
+                &:not(:has(.media-with-text__video-iframe)) .media-with-text__video-field {
+                    padding: 20px;
+                    width: 100%;
+                    position: absolute;
+                    top: 50%;
+                    left: 50%;
+                    transform: translate(-50%, -50%);
+                }
+                .media-with-text__video-field {
+                    padding: 20px;
+                    width: 100%;
+                }
+                .media-with-text__video-iframe {
+                    width: 100%;
+                    padding-bottom: 50%;
+                    position: relative;
+                }
+                span {
+                    font-size: 14px;
+                }
+            }
+
+            .media-with-text__image-upload {
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                justify-content: center;
+                flex-direction: row;
+                gap: 10px;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+
+                span {
+                    flex-basis: 100%;
+                    font-size: 14px;
+                
+                }
+            }
+        }
+    }
+}

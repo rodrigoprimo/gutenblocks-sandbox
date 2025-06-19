@@ -1,0 +1,184 @@
+@use "../../scss/abstracts";
+
+.gdi-services-slider{
+    overflow: hidden;
+    position: relative;
+    margin-bottom: var(--wp--custom--spacing--large-desktop);
+    @include abstracts.media-breakpoint ( max-1199 ) {
+        margin-bottom: var(--wp--custom--spacing--desktop);
+    }
+    @include abstracts.media-breakpoint ( max-991 ) {
+        margin-bottom: var(--wp--custom--spacing--tablet);
+    }
+    @include abstracts.media-breakpoint ( max-767 ) {
+        margin-bottom: var(--wp--custom--spacing--mobile);
+    }
+    &.has_bg_color{
+        background-color: var(--wp--preset--color--primary);
+        padding: var(--wp--custom--spacing--large-desktop) 0;
+        @include abstracts.media-breakpoint ( max-1199 ) {
+            padding: var(--wp--custom--spacing--desktop) 0;
+        }
+        @include abstracts.media-breakpoint ( max-991 ) {
+            padding: var(--wp--custom--spacing--tablet) 0;
+        }
+        @include abstracts.media-breakpoint ( max-767 ) {
+            padding: var(--wp--custom--spacing--mobile) 0;
+        }
+        .title-desc{
+            h2, p{
+                color: var(--wp--preset--color--white);
+            }
+        }
+    }
+    &:before{
+        @include abstracts.media-breakpoint ( min-768 ) {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: calc((100% - var(--wp--style--global--content-size) - var(--wp--style--root--padding-right) - var(--wp--style--root--padding-left))/2);
+            height: 100%;
+            background-color: inherit;
+            z-index: 1;
+        }
+    }
+
+    .gdi-services-slider-inner{
+        position: relative;
+        .title-desc{
+            width: 60%;
+            margin: 0 0 48px 0;
+            @include abstracts.media-breakpoint ( max-767 ) { 
+                margin: 0 0 35px 0;
+                width: 100%;
+            }
+        }
+        .gdi-services-slides{
+            @include abstracts.media-breakpoint ( min-768 ) {
+                position: static;
+            }
+            .gdi-service-slide{
+                width: 28vw;
+                max-width: 538px;
+                margin-right: 35px;
+                overflow: hidden;
+                border: 1.9px solid #DADADA;
+                border-radius: 5px;
+                background-color: var(--wp--preset--color--white);
+                @include abstracts.media-breakpoint ( max-991 ) {
+                    width: 40vw;
+                }
+                @include abstracts.media-breakpoint ( max-767 ) {
+                    width: 100%;
+                    max-width: 100%;
+                    margin: 0 25px;
+                }
+                .img-wrap{
+                    position: relative;
+                    padding-top: 70%;
+                    img{
+                        display: block;
+                        position: absolute;
+                        left: 0;
+                        top: 0;
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                h3{
+                    margin: 0;
+                    padding: 50px 33px;
+                    display: flex;
+                    align-items: center;
+                    gap: 48px;
+                    @include abstracts.media-breakpoint ( max-1199 ) {
+                        padding: 40px 30px;
+                        gap: 30px;
+                    }
+                    @include abstracts.media-breakpoint ( max-991 ) {
+                        padding: 30px 20px;
+                        gap: 20px;
+                    }
+                    &:before{
+                        content: attr(data-number);
+                        font-family: var(--wp--preset--font-family--graphik-semibold);
+                        font-size: 30px;
+                        font-weight: 600;
+                        line-height: 1;
+                        color: var(--slide-number-color);
+                        width: 64px;
+                        height: 64px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        background-color: var(--slide-number-bg-color);
+                        border-radius: 50%;
+                        flex-shrink: 0;
+                    }
+                }
+            }
+            .slick-list{
+                @include abstracts.media-breakpoint ( min-768 ) {
+                    overflow: visible;
+                }
+            }
+            .slick-arrow{
+                z-index: 1;
+                top: 45px;
+                &:before{
+                    background-color: var(--gdi-services-slider-icons-color);
+                }
+                @include abstracts.media-breakpoint ( min-768 ) {
+                    &.slick-next{
+                        right: 0;
+                    }
+                    &.slick-prev{
+                        left: auto;
+                        right: 30px;
+                    }
+                }
+                @include abstracts.media-breakpoint ( max-767 ) {
+                    &.slick-next{
+                        right: 0;
+                    }
+                    &.slick-prev{
+                        left: 0;
+                    }
+                }
+                &.slick-disabled{
+                    opacity: 0.45;
+                }
+            }
+            .slick-dots{
+                li{
+                    button{
+                        &:before{
+                            background-color: var(--gdi-services-slider-icons-color);
+                        }
+                    }
+                }
+            }
+            &:not(.slick-initialized){
+                display: flex;
+                flex-wrap: wrap;
+                gap: 35px;
+                .gdi-service-slide{
+                    margin: 0;
+                    width: calc(33.33% - 23.33px);
+                }
+            }
+        }
+    }
+
+    &.hide-numbers{
+        .gdi-service-slide {
+            h3{
+                &:before{
+                    display: none !important;
+                }
+            }
+        }
+    }
+}

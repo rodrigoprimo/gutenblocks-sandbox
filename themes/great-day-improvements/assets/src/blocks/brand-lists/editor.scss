@@ -1,0 +1,14 @@
+.header-top {
+    .header-top-brands-list__media {
+        flex-wrap: wrap;
+        justify-content: flex-start !important;
+        gap: 40px 70px !important;
+        .add-item-wrap {
+            margin: 0;
+            z-index: 99;
+        }
+    }
+    &.hide-on-edit{
+        display: none;
+    }
+}

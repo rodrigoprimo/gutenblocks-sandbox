@@ -1,0 +1,97 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "gdi-service-locator/hero-banner",
+  "version": "0.1.0",
+  "apiVersion": 3,
+  "title": "Hero Banner",
+  "category": "gdi-service-locator",
+  "icon": "dashicons dashicons-id-alt",
+  "description": "The hero banner block includes Media, Title, Content.",
+  "keywords": [
+    "Media",
+    "Text",
+    "Banner"
+  ],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "gdi-service-locator",
+  "attributes": {
+    "sectionTitle": {
+      "type": "string",
+      "default": ""
+    },
+    "sectionDesc": {
+      "type": "string",
+      "default": ""
+    },
+    "showTitle": {
+      "type": "boolean",
+      "default": true
+    },
+    "showDesc": {
+      "type": "boolean",
+      "default": true
+    },
+    "showOverlay": {
+      "type": "boolean",
+      "default": true
+    },
+    "enableFullBlackOverlay": {
+      "type": "boolean",
+      "default": false
+    },
+    "showBottomBorder": {
+      "type": "boolean",
+      "default": true
+    },
+    "showServiceLocator": {
+      "type": "boolean",
+      "default": true
+    },
+    "showCategories": {
+      "type": "boolean",
+      "default": true
+    },
+    "imageID": {
+      "type": "number",
+      "default": ""
+    },
+    "imageURL": {
+      "type": "string",
+      "default": ""
+    },
+    "imageAlt": {
+      "type": "string",
+      "default": ""
+    },
+    "imageWidth": {
+      "type": "number",
+      "default": ""
+    },
+    "imageHeight": {
+      "type": "number",
+      "default": ""
+    },
+    "headingColor": {
+      "type": "string",
+      "default": ""
+    },
+    "descColor": {
+      "type": "string",
+      "default": ""
+    },
+    "borderColor": {
+      "type": "string",
+      "default": ""
+    },
+    "contentAlignment": {
+      "type": "string",
+      "default": "gdi-align-left"
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js"
+}

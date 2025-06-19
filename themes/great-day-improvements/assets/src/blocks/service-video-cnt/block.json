@@ -1,0 +1,108 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/service-video-cnt",
+  "version": "0.1.0",
+  "title": "Service Video Content",
+  "category": "great-day-improvements",
+  "icon": "video-alt2",
+  "description": "Set services video and heading with content side-by-side for a richer layout.",
+  "keywords": ["media", "text", "servcie","embed", "static", "video", "great-day-improvements"],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "default": ""
+    },
+    "description": {
+       "type": "string",
+       "default": ""
+    },
+    "showHeading": {
+      "type": "boolean",
+      "default": true
+    },
+    "showDescription": {
+      "type": "boolean",
+      "default": true
+    },
+    "videos": {
+      "type": "array",
+      "default": []
+    },
+    "bgColor": {
+      "type": "string",
+      "default": ""
+    },
+    "headingColor":{
+        "type": "string",
+       "default": ""
+    },
+    "descColor": {
+        "type": "string",
+       "default": ""
+    },
+    "isVideoEnabled": {
+			"type": "boolean",
+			"default": false
+		},
+    "thumbnailID": {
+			"type": "number",
+			"default": 0
+		},
+		"thumbnailURL": {
+			"type": "string",
+			"default": ""
+		},
+		"mediaID": {
+			"type": "number",
+			"default": 0
+		},
+		"mediaURL": {
+			"type": "string",
+			"default": ""
+		},
+		"mediaMime": {
+			"type": "string",
+			"default": ""
+		},
+		"mediaType": {
+			"type": "string",
+			"default": ""
+		},
+		"mediaAlt": {
+			"type": "string",
+			"default": ""
+		},
+		"mediaWidth": {
+			"type": "number",
+			"default": ""
+		},
+		"mediaHeight": {
+			"type": "number",
+			"default": ""
+		},
+		"videoEmbedURL": {
+			"type": "string",
+			"default": ""
+		},
+    "videoBoxbgColor": {
+			"type": "string",
+			"default": ""
+		},
+    "videoTitleColor": {
+			"type": "string",
+			"default": ""
+		},
+    "htmlAnchor": {
+			"type": "string",
+			"default": ""
+		}
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "viewScript": [ "file:./view.js" ],
+  "style": "file:./style-index.css"
+}

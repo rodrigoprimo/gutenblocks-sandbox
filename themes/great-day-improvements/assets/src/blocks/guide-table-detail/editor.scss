@@ -1,0 +1,111 @@
+/**
+ * The following styles get applied only on editor.
+ */
+ 
+ .editor-styles-wrapper {
+    .gdi-guide-table-details {
+        font-weight: 400;
+        border: solid 1px var(--wp--preset--color--black);
+        display: flex;
+        flex-flow: row wrap;
+        font-size: 18px;
+        margin: 24px 0;
+        color: var(--wp--preset--color--gray);
+        @media only screen and (min-width: 728px) {
+            flex-wrap: nowrap;
+            margin: 48px 0;
+        }
+        &__primary, &__secondary {
+            display: flex;
+            flex-flow: column;
+            text-align: center;
+            @media only screen and (min-width: 728px) {
+                flex-basis: calc(100%/3);
+            }
+        }
+        &__secondary {
+            word-break: break-word;
+            padding: 16px;
+            flex-basis: 50%;
+            @media only screen and (min-width: 728px) {
+                padding: 0;
+            }
+            &:last-of-type {
+                border-left: solid 1px;
+            }
+        }
+        &__primary {
+            border-bottom: solid 1px;
+            flex-basis: 100%;
+            padding: 20px 10px;
+            @media only screen and (min-width: 728px) {
+                border-right: solid 1px;
+                padding: 0;
+                border-bottom: none;
+            }
+        }
+        &__title {
+            font-size: 18px !important;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            line-height: 19.8px;
+            color: var(--wp--preset--color--gray);
+            font-weight: 600;
+            margin: 0;
+            @media only screen and (min-width: 728px) {
+                padding: 26px 10px;
+                border-bottom: solid 1px;
+            }
+        }
+        &__content {
+            display: flex;
+            flex-flow: column;
+            flex-grow: 1;
+            justify-content: center;
+            padding-top: 8px;
+            @media only screen and (min-width: 728px) {
+                padding: 64px 20px;
+            }
+            > span {
+                @media only screen and (min-width: 728px) {
+                    margin-bottom: 8px;
+                }
+            }
+        }
+        &__skill-wrapper {
+            display: flex;
+            flex-flow: row nowrap;
+            justify-content: center;
+            margin-top: -8px;
+            gap: 30px;
+            margin-bottom: 35px;
+            @media only screen and (min-width: 728px) {
+                margin-top: 0px;
+            }
+        }
+        &__skill {
+            display: inline-block;
+            &::before {
+                content: "";
+                display: inline-block;
+                height: 30px;
+                width: 30px;
+                background-color: var(--wp--preset--color--orange);
+                border-radius: 50%;
+                // font-size: 74px;
+                // letter-spacing: 0px;
+                // line-height: 1;
+            }
+        }
+        
+        &__skill.unrated {
+            //background-color: var(--wp--preset--color--orange);
+            //color: #f8eccd;
+            opacity: 50%;
+        }
+        &__skill-level {
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+    }
+}

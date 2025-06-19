@@ -1,0 +1,49 @@
+.zipcode-header-wrap {
+    background: #fff;
+    padding: 10px;
+    border: 1px solid #d3d3d3;
+}
+
+.csv-form-container form {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+
+    .file-upload {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        .file-input-wrapper {
+            input {
+                width: 200px;
+            }
+        }
+    }
+}
+
+#csv-import-result {
+    .import-result {
+        display: none;
+        margin-top: 10px;
+        background: #fff;
+        padding: 5px;
+        border: 1px solid #d3d3d3;
+        border-radius: 4px;
+
+       ul:empty {
+        margin: 0;
+       }
+    }
+    .imported.import-result {
+        background: #f3fff3;
+    }
+    
+    .errors.import-result {
+        background: #ffe3e3;
+    }
+
+    .updates.import-result {
+        background: rgb(252, 240, 219);    
+    }
+}

@@ -1,0 +1,93 @@
+@use '../../scss/abstracts';
+
+.blog-post-wrapper {
+    margin-bottom: var(--wp--custom--spacing--large-desktop);
+    @include abstracts.media-breakpoint ( max-1199 ) {
+        margin-bottom: var(--wp--custom--spacing--desktop);
+    }
+    @include abstracts.media-breakpoint ( max-991 ) {
+        margin-bottom: var(--wp--custom--spacing--tablet);
+    }
+    @include abstracts.media-breakpoint ( max-767 ) {
+        margin-bottom: var(--wp--custom--spacing--mobile);
+    }
+    &.has_bg_color{
+        padding: var(--wp--custom--spacing--large-desktop) 0;
+        @include abstracts.media-breakpoint ( max-1199 ) {
+            padding: var(--wp--custom--spacing--desktop) 0;
+        }
+        @include abstracts.media-breakpoint ( max-991 ) {
+            padding: var(--wp--custom--spacing--tablet) 0;
+        }
+        @include abstracts.media-breakpoint ( max-767 ) {
+            padding: var(--wp--custom--spacing--mobile) 0;
+        }
+    }
+
+   .single-post-details{
+        h2{
+            a{
+                color: inherit;
+            }
+        }
+        h2, p{
+            max-width: 50rem;
+            @include abstracts.media-breakpoint ( max-767 ) {
+                max-width: 100%;
+            }
+        }
+        h2+p{
+            margin-bottom: 48px;
+            @include abstracts.media-breakpoint ( max-767 ) {
+                margin-bottom: 35px;
+            }
+        }
+        img{
+            display: block;
+        }
+   }
+
+   &.wrapper-multi-post{
+        .post-list__detail-heading{
+            h2{
+                text-align: center;
+            }
+        }
+        .post-list__items{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 35px 30px;
+            margin: 0 auto;
+            @include abstracts.media-breakpoint ( max-767 ) {
+                grid-template-columns: repeat(1, 1fr);
+            }
+            .post-list__image{
+                margin-bottom: 38px;
+                @include abstracts.media-breakpoint ( max-767 ) {
+                    margin-bottom: 15px;
+                }
+                a{
+                    position: relative;
+                    padding-top: 90%;
+                    display: block;
+                    img{
+                        display: block;
+                        position: absolute;
+                        left: 0;
+                        top: 0;
+                        width: 100%;
+                        height: 100%;
+                        border-radius: 5px;
+                    }
+                }
+            }
+            .post-list__content{
+                h3{
+                    a{
+                        color: inherit;
+                    }
+                }
+            }
+        }
+   }
+}

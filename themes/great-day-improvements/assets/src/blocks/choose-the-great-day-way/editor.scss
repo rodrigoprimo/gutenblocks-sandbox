@@ -1,0 +1,60 @@
+@use '../../scss/abstracts';
+
+.choose-the-great-day-way-section{
+    &.is-edit-mode {
+        .column-section{
+            .column{
+                background-color: var(--wp--preset--color--lightgray) !important;
+            }
+            h2, h3, p{
+                color: var(--wp--preset--color--gray) !important;
+            }
+        }
+    }
+    .edit-preview{
+        .edit-preview-btn{
+            display: block;
+            margin-left: auto;
+        }
+    }
+    .column-section{
+        .column{
+            .allow-link{
+                text-align: right;
+            }
+            .select-card-type{
+                margin-bottom: 20px;
+            }
+            .css-1qgnqff, .components-form-token-field__suggestions-list{
+                background-color: #fff;
+            }
+            .components-base-control__field{
+                &>.components-text-control__input{
+                    height: 40px;
+                }
+            }
+            .components-input-control__container{
+                select.components-select-control__input{
+                    height: 40px;
+                }
+            }
+            .components-combobox-control{
+                margin-bottom: 20px;
+            }
+            &>.components-base-control{
+                margin-bottom: 20px;
+            }
+            .components-radio-control{
+                .components-flex{
+                    flex-direction: row;
+                    gap: 15px;
+                    justify-content: flex-start;
+                }
+            }
+
+            .item-filter-by{
+                color: var(--wp--preset--color--gray) !important;
+            }
+        }
+    }
+}

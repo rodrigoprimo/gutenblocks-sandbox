@@ -1,0 +1,97 @@
+@use "../../scss/abstracts";
+
+.accordion-section {
+    margin-bottom: var(--wp--custom--spacing--large-desktop);
+    @include abstracts.media-breakpoint ( max-1199 ) {
+        margin-bottom: var(--wp--custom--spacing--desktop);
+    }
+    @include abstracts.media-breakpoint ( max-991 ) {
+        margin-bottom: var(--wp--custom--spacing--tablet);
+    }
+    @include abstracts.media-breakpoint ( max-767 ) {
+        margin-bottom: var(--wp--custom--spacing--mobile);
+    }
+    &.has_bg_color{
+        background-color: var(--wp--preset--color--primary);
+        padding: var(--wp--custom--spacing--large-desktop) 0;
+        @include abstracts.media-breakpoint ( max-1199 ) {
+            padding: var(--wp--custom--spacing--desktop) 0;
+        }
+        @include abstracts.media-breakpoint ( max-991 ) {
+            padding: var(--wp--custom--spacing--tablet) 0;
+        }
+        @include abstracts.media-breakpoint ( max-767 ) {
+            padding: var(--wp--custom--spacing--mobile) 0;
+        }
+    }
+
+	.accordion-section-inner{
+		max-width: 1228px;
+		margin: 0 auto;
+
+		.accordions{
+			background-color: #fff;
+			box-shadow: 0px 11px 30px 0px #00000014;
+			.accordion{
+				&:not(:first-child){
+					border-top: 1px solid #B7B7B7;
+				}
+				.accordion-title{
+					padding: 27px 50px;
+					display: flex;
+					align-items: center;
+					justify-content: space-between;
+					gap: 20px;
+					cursor: pointer;
+					@include abstracts.media-breakpoint ( max-767 ) {
+						padding: 22px 20px;
+					}
+					h3{
+						margin: 0;
+						font-size: clamp(1.063rem, 0.915vw + 0.776rem, 1.875rem);
+					}
+					svg{
+						flex-shrink: 0;
+						align-self: flex-start;
+						transition: all 0.2s;
+						@include abstracts.media-breakpoint ( max-767 ) {
+							width: 24px;
+							height: auto;
+						}
+					}
+				}
+				.accordion-content{
+					display: none;
+					padding: 0 50px 27px;
+					@include abstracts.media-breakpoint ( max-767 ) {
+						padding: 0 20px 22px;
+					}
+					.accordion-content-wrap{
+						padding: 0 45px 0 23px;
+						border-left: 5px solid var(--wp--preset--color--primary);
+						@include abstracts.media-breakpoint ( max-767 ) {
+							border-left: 3px solid var(--wp--preset--color--primary);
+							padding: 0 25px 0 15px;
+						}
+						ul{
+							padding-left: 15px;
+							li{
+								&:not(:last-child){
+									margin-bottom: 5px;
+								}
+							}
+						}
+					}
+				}
+
+				&.is_active{
+					.accordion-title{
+						svg{
+							transform: rotate(180deg);
+						}
+					}
+				}
+			}
+		}
+	}
+}

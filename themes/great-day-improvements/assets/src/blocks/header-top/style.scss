@@ -1,0 +1,37 @@
+.header-top {
+    background-color: rgba(0 53 138 / 5%);
+
+    .header-top-brands-list__inner {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 15px 0;
+
+        .header-top-brands-list__media {
+            display: flex;
+            flex-direction: row;
+            flex-basis: 100%;
+            gap: 40px;
+            justify-content: space-evenly;
+            align-items: center;
+
+            .header-top-brands-list__item {
+                align-self: center;
+                max-width: 150px;
+                img {
+                    opacity: 40%;
+                    filter: grayscale(100%);
+                    -webkit-filter: grayscale(100%);
+                    width: 100%;
+                   
+                }
+                &:hover {
+                    img {
+                        opacity: 1;
+                        filter: none;
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,105 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/blog-posts",
+  "version": "0.1.0",
+  "title": "Blog Posts",
+  "category": "great-day-improvements",
+  "icon": "welcome-write-blog",
+  "description": "The blog posts block display the single or multiple blog posts as per the layout selection",
+  "keywords": [
+    "Blog",
+    "Posts"
+  ],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+    "layout": {
+      "type": "string",
+      "default": ""
+    },
+    "orderBy": {
+      "type": "string",
+      "default": "date_desc"
+    },
+    "postLimit": {
+      "type": "number",
+      "default": 3
+    },
+    "service": {
+      "type": "object",
+      "default": {
+        "value": null,
+        "label": null
+      }
+    },
+    "brand": {
+      "type": "object",
+      "default": {
+        "value": null,
+        "label": null
+      }
+    },
+    "location": {
+      "type": "object",
+      "default": {
+        "value": null,
+        "label": null
+      }
+    },
+    "category": {
+      "type": "object",
+      "default": {
+        "value": null,
+        "label": null
+      }
+    },
+    "selectedPost": {
+      "type": "object",
+      "default": {
+        "value": null,
+        "label": null
+      }
+    },
+    "isRelatedPost": {
+      "type": "boolean",
+      "default": false
+    },
+    "excludePosts": {
+      "type": "string",
+      "default": ""
+    },
+    "bgColor": {
+      "type": "string",
+      "default": ""
+    },
+    "headingColor": {
+      "type": "string",
+      "default": ""
+    },
+    "titleColor": {
+      "type": "string",
+      "default": ""
+    },
+    "descColor": {
+      "type": "string",
+      "default": ""
+    },
+    "heading": {
+      "type": "string",
+      "default": ""
+    },
+    "showHeading": {
+      "type": "boolean",
+      "default": true
+    },
+    "htmlAnchor": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

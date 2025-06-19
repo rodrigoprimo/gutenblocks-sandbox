@@ -1,0 +1,53 @@
+@use '../../scss/abstracts';
+
+.popular-post-wrapper{
+    border-top: 4px solid var(--wp--preset--color--primary);
+    margin-bottom: 48px;
+    @include abstracts.media-breakpoint ( max-767 ) {
+        margin-bottom: 40px;
+    }
+    .popular-post__main{
+        padding-top: 40px;
+        @include abstracts.media-breakpoint ( max-767 ) {
+            padding-top: 35px;
+        }
+        .popular-post__heading{
+            h2{
+                margin-bottom: 35px;
+            }
+        }
+        .popular-post__item{
+            &:not(:last-child){
+                margin-bottom: 48px;
+                @include abstracts.media-breakpoint ( max-767 ) {
+                    margin-bottom: 35px;
+                }
+            }
+            .popular-post__item__thumbnail{
+                margin-bottom: 35px;
+                @include abstracts.media-breakpoint ( max-767 ) {
+                    margin-bottom: 15px;
+                }
+                a{
+                    img{
+                        display: block;
+                        width: 100%;
+                        height: auto;
+                        border-radius: 5px;
+                    }
+                }
+            }
+            .popular-post__item__content{
+                h3{
+                    font-size: 28px;
+                    font-family: var(--wp--preset--font-family--primary-body);
+                    font-weight: 600;
+                    margin: 0;
+                    a{
+                        color: inherit;
+                    }
+                }
+            }
+        }
+    }
+}

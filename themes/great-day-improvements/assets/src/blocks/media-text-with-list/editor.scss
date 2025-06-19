@@ -1,0 +1,55 @@
+.layout-selector {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+
+	.layout-option {
+		border: 1px solid #e3e3e3;
+		padding: 10px 0;
+		cursor: pointer;
+		text-align: center;
+		width: calc(50% - 10px);
+		height: auto;
+		display: block;
+		margin-top: 0 !important;
+		margin-bottom: 10px;
+
+		&.selected {
+			border-color: var(
+				--wp--preset--color--skyline-blue
+			); // Highlight selected layout with border
+		}
+
+		img {
+			display: block;
+			margin-bottom: 5px;
+			height: auto;
+			width: 200px;
+			object-fit: cover;
+		}
+
+		span {
+			display: block;
+			font-weight: 700;
+		}
+	}
+}
+
+.image-preview {
+    font-size: 0;
+}
+
+.media-text-with-list__image-upload {
+    margin-top: 15px;
+}
+
+// .media-text-with-list {
+//     .media-text-with-list__inner { 
+//         .media-text-with-list__content {
+//             flex-basis: 50%;
+//         }
+//         .media-text-with-list__images-container { 
+//             flex-basis: 50%;
+//         }
+//     }
+// }

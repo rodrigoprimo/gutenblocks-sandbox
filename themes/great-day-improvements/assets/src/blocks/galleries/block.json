@@ -1,0 +1,69 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"name": "great-day-improvements/galleries",
+	"version": "0.1.0",
+	"apiVersion": 3,
+	"title": "Galleries",
+	"category": "great-day-improvements",
+	"icon": "dashicons dashicons-schedule",
+	"description": "This is the Gallery block. It will show the manually selected gallery items by the admin.",
+	"keywords": ["gallery", "image", "popup"],
+	"supports": {
+	  "html": false
+	},
+	"textdomain": "great-day-improvements",
+	"attributes": {
+		"blockID": {
+			"type": "string",
+			"default": ""
+		},
+		"layout": {
+			"type": "string",
+			"default": "full"
+		},
+        "galleryItems": {
+            "type": "array",
+            "default": []
+        },
+		"videoControls": {
+			"type": "boolean",
+			"default": false
+		},
+		"videoAutoPlay": {
+			"type": "boolean",
+			"default": false
+		},
+		"videoLoop": {
+			"type": "boolean",
+			"default": false
+		},
+		"videoMuted": {
+			"type": "boolean",
+			"default": false
+		},
+		"customPlayerIcon": {
+			"type": "boolean",
+			"default": true
+		},
+		"videoBtnGradient": {
+			"type": "string",
+			"default": ""
+		},
+		"styleLayout": {
+			"type": "string",
+			"default": "layout-1"
+		},
+		"modalToggle": {
+			"type": "boolean",
+			"default": true
+		},
+		"captionToggle": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"viewScript": [ "file:./view.js" ],
+    "editorStyle": "file:./index.css",
+    "style": "file:./style-index.css"
+}

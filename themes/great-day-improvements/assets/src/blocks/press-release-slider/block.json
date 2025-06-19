@@ -1,0 +1,102 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"name": "great-day-improvements/press-release-slider",
+	"version": "0.1.0",
+	"apiVersion": 3,
+	"title": "Press Release Slider",
+	"category": "great-day-improvements",
+	"icon": "dashicons dashicons-groups great-day-improvements-block-icon",
+	"description": "The press release slider block display the sticky or featured press releases in a slider",
+	"keywords": ["Press", "Release", "Slider", "News"],
+	"supports": {
+		"html": false
+	},
+	"textdomain": "great-day-improvements",
+	"attributes": {
+		"postLimit": {
+			"type": "number",
+			"default": 5
+		},
+    	"orderBy": {
+			"type": "string",
+			"default": "date_desc"
+		},
+		"isSticky": {
+			"type": "boolean",
+			"default": true
+		},
+		"service": {
+			"type": "object",
+			"default": {
+				"value": null,
+				"label": null
+			}
+		},
+		"brand": {
+			"type": "object",
+			"default": {
+				"value": null,
+				"label": null
+			}
+		},
+		"location": {
+			"type": "object",
+			"default": {
+				"value": null,
+				"label": null
+			}
+		},
+		"btnText": {
+			"type": "string",
+			"default": "Learn More"
+		},
+		"showDesc": {
+			"type": "boolean",
+			"default": true
+		},
+		"showBtn": {
+			"type": "boolean",
+			"default": true
+		},
+		"showCat": {
+			"type": "boolean",
+			"default": true
+		},
+		"titleColor": {
+			"type": "string",
+			"default": ""
+		},
+		"catColor": {
+			"type": "string",
+			"default": ""
+		},
+		"descColor": {
+			"type": "string",
+			"default": ""
+		},
+		"btnBgColor": {
+			"type": "string",
+			"default": ""
+		},
+		"btnTxtColor": {
+			"type": "string",
+			"default": ""
+		},
+		"borderColor": {
+			"type": "string",
+			"default": ""
+		},
+		"autoPlay": {
+			"type": "boolean",
+			"default": true
+		},
+		"arrowVisibility": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+  	"viewScript": [ "file:./view.js" ]
+}

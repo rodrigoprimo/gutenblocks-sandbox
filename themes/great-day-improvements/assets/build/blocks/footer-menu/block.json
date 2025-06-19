@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/footer-menu",
+  "version": "0.1.0",
+  "apiVersion": 3,
+  "title": "Footer Menu",
+  "category": "great-day-improvements",
+  "icon": "menu",
+  "description": "This block displays the primary footer menu.",
+  "keywords": [],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+    "blockID": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

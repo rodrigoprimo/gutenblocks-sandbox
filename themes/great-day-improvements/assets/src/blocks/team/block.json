@@ -1,0 +1,77 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"name": "great-day-improvements/team",
+	"version": "0.1.0",
+	"apiVersion": 3,
+	"title": "Team",
+	"category": "great-day-improvements",
+	"icon": "dashicons dashicons-groups great-day-improvements-block-icon",
+	"description": "The team block includes Media & Content.",
+	"keywords": ["Media", "Text", "repeater"],
+	"supports": {
+		"html": false
+	},
+	"textdomain": "great-day-improvements",
+	"attributes": {
+		"blockID": {
+			"type": "string",
+			"default": ""
+		},
+		"heading": {
+			"type": "string",
+			"default": ""
+		},
+		"subHeading": {
+			"type": "string",
+			"default": ""
+		},
+		"listItems": {
+			"type": "array",
+			"default": []
+		},
+		"showHeading": {
+			"type": "boolean",
+			"default": true
+		},
+		"showSubHeading": {
+			"type": "boolean",
+			"default": true
+		},
+		"showDesc": {
+			"type": "boolean",
+			"default": true
+		},
+		"bgColor": {
+			"type": "string",
+			"default": ""
+		},
+		"headingColor": {
+			"type": "string",
+			"default": ""
+		},
+		"subHeadingColor": {
+			"type": "string",
+			"default": ""
+		},
+		"nameColor": {
+			"type": "string",
+			"default": ""
+		},
+		"descColor": {
+			"type": "string",
+			"default": ""
+		},
+		"htmlAnchor": {
+			"type": "string",
+			"default": ""
+		},
+		"iconColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScript": "file:./view.js"
+}

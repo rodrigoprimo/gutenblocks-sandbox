@@ -1,0 +1,123 @@
+/**
+ * The following styles get applied on both the frontend and editor.
+ */
+
+@use "../../scss/abstracts";
+
+ .gdi-guide-table-details {
+    font-weight: 400;
+    border: solid 1px var(--wp--preset--color--black);
+    display: flex;
+    flex-flow: row wrap;
+    font-size: 18px;
+    margin: 32px 0;
+    color: var(--wp--preset--color--gray);
+    @include abstracts.media-breakpoint ( min-768 ) {
+        flex-wrap: nowrap;
+        margin: 48px 0;
+    }
+     &__primary, &__secondary {
+         display: flex;
+         flex-flow: column;
+         text-align: center;
+         @include abstracts.media-breakpoint ( min-768 ) {
+             flex-basis: calc(100%/3);
+         }
+     }
+     &__secondary {
+         word-break: break-word;
+         padding: 16px;
+         @include abstracts.media-breakpoint ( min-768 ) {
+             padding: 0;
+         }
+         &:last-of-type {
+             border-left: solid 1px;
+
+             @include abstracts.media-breakpoint ( max-767 ) {
+                border-left: 0;
+                border-top: 1px solid;
+             }
+         }
+         @include abstracts.media-breakpoint ( max-767 ) {
+            flex-basis: 100%;
+            padding: 0;
+         }
+     }
+     &__primary {
+         border-bottom: solid 1px;
+         padding: 20px 10px;
+         @include abstracts.media-breakpoint ( min-768 ) {
+             border-right: solid 1px;
+             padding: 0;
+             border-bottom: none;
+         }
+         @include abstracts.media-breakpoint ( max-767 ) {
+            padding: 0;
+         }
+     }
+     &__title {
+        font-size: 18px !important;
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+        line-height: 19.8px;
+        color: var(--wp--preset--color--gray);
+        font-weight: 600;
+        margin: 0;
+        @include abstracts.media-breakpoint ( min-768 ) {
+            padding: 26px 10px;
+            border-bottom: solid 1px;
+        }
+        @include abstracts.media-breakpoint ( max-767 ) {
+            padding: 26px 10px;
+            border-bottom: solid 1px;
+        }
+     }
+     &__content {
+        display: flex;
+        flex-flow: column;
+        flex-grow: 1;
+        justify-content: center;
+        padding: 30px 25px;
+        @include abstracts.media-breakpoint ( min-768 ) {
+            padding: 64px 20px;
+        }
+        @include abstracts.media-breakpoint ( max-767 ) {
+            padding: 60px 20px;
+        }
+        
+        > span {
+            @include abstracts.media-breakpoint ( min-768 ) {
+                margin-bottom: 8px;
+            }
+        }
+     }
+     &__skill-wrapper {
+            display: flex;
+            flex-flow: row nowrap;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 35px;
+            @include abstracts.media-breakpoint ( min-768 ) {
+             margin-top: 0px;
+            }
+     }
+     &__skill {
+        display: inline-block;
+        &::before {
+            content: "";
+            display: inline-block;
+            height: 30px;
+            width: 30px;
+            background-color: var(--wp--preset--color--orange);
+            border-radius: 50%;
+        }
+    }
+    
+    &__skill.unrated {
+        opacity: 50%;
+    }
+     &__skill-level {
+         font-weight: 400;
+         margin-bottom: 8px;
+     }
+ }

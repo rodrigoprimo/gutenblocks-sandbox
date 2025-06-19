@@ -1,0 +1,71 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/accordion-block",
+  "version": "0.1.0",
+  "apiVersion": 3,
+  "title": "Accordion/Faq Block",
+  "category": "great-day-improvements",
+  "icon": "excerpt-view great-day-improvements-block-icon",
+  "description": "The Accordion block includes Title and Content.",
+  "keywords": [
+    "Accordion",
+    "FAQ",
+    "repeater",
+    "great-day-improvements"
+  ],
+  "supports": {
+    "html": false
+  },
+  "example": {
+    "attributes": {
+      "previewAccordionBlockImg": true
+    }
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+    "blockID": {
+      "type": "string",
+      "default": ""
+    },
+    "listItems": {
+      "type": "array",
+      "default": []
+    },
+    "sectionTitle": {
+      "type": "string",
+      "default": ""
+    },
+    "showHeading": {
+      "type": "boolean",
+      "default": true
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": ""
+    },
+    "headingColor": {
+      "type": "string",
+      "default": ""
+    },
+    "titleColor": {
+      "type": "string",
+      "default": ""
+    },
+    "iconColor": {
+      "type": "string",
+      "default": "#FF5000"
+    },
+    "descColor": {
+      "type": "string",
+      "default": ""
+    },
+    "previewAccordionBlockImg": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js"
+}

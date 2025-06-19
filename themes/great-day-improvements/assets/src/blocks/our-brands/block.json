@@ -1,0 +1,81 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"name": "great-day-improvements/our-brands",
+	"version": "0.1.0",
+	"apiVersion": 3,
+	"title": "Our Brands",
+	"category": "great-day-improvements",
+	"icon": "dashicons dashicons-groups great-day-improvements-block-icon",
+	"description": "The Our Brands block is designed to elegantly display all associated brands on your website.",
+	"keywords": ["Our", "Brands", "Company"],
+	"supports": {
+		"html": false
+	},
+	"textdomain": "great-day-improvements",
+	"attributes": {		
+		"heading": {
+			"type": "string",
+			"default": "Our Brands"
+		},
+		"postLimit": {
+			"type": "number",
+			"default": 15
+		},
+    	"orderBy": {
+			"type": "string",
+			"default": "menu_order"
+		},
+		"showHeading": {
+			"type": "boolean",
+			"default": true
+		},
+		"showBtn": {
+			"type": "boolean",
+			"default": true
+		},
+		"bgColor": {
+			"type": "string",
+			"default": ""
+		},
+		"headingColor": {
+			"type": "string",
+			"default": ""
+		},
+		"titleColor": {
+			"type": "string",
+			"default": ""
+		},
+		"descColor": {
+			"type": "string",
+			"default": ""
+		},
+		"btnBgColor": {
+			"type": "string",
+			"default": ""
+		},
+		"btnTxtColor": {
+			"type": "string",
+			"default": ""
+		},
+		"autoPlay": {
+			"type": "boolean",
+			"default": true
+		},
+		"arrowVisibility": {
+			"type": "boolean",
+			"default": true
+		},
+		"dotsVisibility": {
+			"type": "boolean",
+			"default": true
+		},
+		"iconColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+  	"viewScript": [ "file:./view.js" ]
+}

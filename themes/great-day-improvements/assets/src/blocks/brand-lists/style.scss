@@ -1,0 +1,103 @@
+@use "../../scss/abstracts";
+
+.header-top {
+    background-color: rgba(0 53 138 / 5%);
+    overflow: hidden;
+
+    .header-top-brands-list__inner {
+        // display: flex;
+        // justify-content: center;
+        // align-items: center;
+        padding: 15px 0;
+        @include abstracts.media-breakpoint ( max-991 ) {
+            padding: 5px 0;
+        }
+
+        .header-top-brands-list__media {
+            // display: flex;
+            // flex-direction: row;
+            // flex-basis: 100%;
+            // gap: 40px;
+            // justify-content: space-evenly;
+            // align-items: center;
+
+            .header-top-brands-list__item {
+                align-self: center;
+                // max-width: 150px;
+                margin: 0 20px;
+                @include abstracts.media-breakpoint ( max-767 ) {
+                    margin: 0 15px;
+                }
+                img {
+                    opacity: 70%;
+                    filter: grayscale(100%);
+                    -webkit-filter: grayscale(100%);
+                    width: auto;
+                    height: auto;
+                    max-width: 155px;
+                    max-height: 59px;
+                    object-fit: contain;
+                    object-position: center;
+                    margin: 0 auto;
+                }
+                &:hover {
+                    img {
+                        opacity: 1;
+                        filter: none;
+                    }
+                }
+            }
+
+            &:not(.slick-initialized){
+                display: flex;
+                align-items: center;
+                gap: 70px;
+                overflow: hidden;
+
+                @include abstracts.media-breakpoint ( max-991 ) {
+                    gap: 40px;
+                }
+
+                @include abstracts.media-breakpoint ( max-991 ) {
+                    gap: 30px;
+                }
+
+                .header-top-brands-list__item{
+                    width: calc(14.28% - 60px);
+                    margin: 0;
+                    flex-shrink: 0;
+
+                    @include abstracts.media-breakpoint ( max-991 ) {
+                        width: calc(20% - 32px);
+                    }
+
+                    @include abstracts.media-breakpoint ( max-991 ) {
+                        width: calc(33.33% - 20px);
+                    }
+                }
+            }
+
+            // .slick-list{
+            //     margin: 0 -35px;
+            //     @include abstracts.media-breakpoint ( max-991 ) {
+            //         margin: 0 -20px;
+            //     }
+            //     @include abstracts.media-breakpoint ( max-767 ) {
+            //         margin: 0 -15px;
+            //     }
+            // }
+
+            .slick-track{
+                display: flex;
+                align-items: center;
+            }
+
+            .slick-arrow{
+                z-index: 999;
+                &:before{
+                    filter: brightness(0);
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,150 @@
+@use "../../scss/abstracts";
+
+.gdi-about-brands--slider {
+    margin-bottom: var(--wp--custom--spacing--large-desktop);
+    @include abstracts.media-breakpoint ( max-1199 ) {
+        margin-bottom: var(--wp--custom--spacing--desktop);
+    }
+    @include abstracts.media-breakpoint ( max-991 ) {
+        margin-bottom: var(--wp--custom--spacing--tablet);
+    }
+    @include abstracts.media-breakpoint ( max-767 ) {
+        margin-bottom: var(--wp--custom--spacing--mobile);
+    }
+    &.has_bg_color{
+        background-color: var(--wp--preset--color--lightgray);
+        padding: var(--wp--custom--spacing--large-desktop) 0;
+        @include abstracts.media-breakpoint ( max-1199 ) {
+            padding: var(--wp--custom--spacing--desktop) 0;
+        }
+        @include abstracts.media-breakpoint ( max-991 ) {
+            padding: var(--wp--custom--spacing--tablet) 0;
+        }
+        @include abstracts.media-breakpoint ( max-767 ) {
+            padding: var(--wp--custom--spacing--mobile) 0;
+        }
+    }
+
+    .section-heading{
+        text-align: center;
+        // @include abstracts.media-breakpoint ( min-768 ) {
+        //     margin-bottom: 15px;
+        // }
+    }
+
+    .gdi-about-brands--slider__wrapper{
+        .gdi-about-brands--slider__item {
+            display: flex;
+            flex-wrap: nowrap;
+            gap: calc(clamp(3.125rem, 6.51vw + 0rem, 7.813rem));
+            @include abstracts.media-breakpoint ( max-767 ) {
+                gap: 35px;
+            }
+
+            .gdi-about-brands--slider__left-col {
+                flex-basis: 50%;
+
+                .brand-image {
+                    margin-bottom: 48px;
+
+                    img{
+                        filter: brightness(0) invert(1);
+                        max-width: 45%;
+                        max-height: 100px;
+                    }
+
+                    @include abstracts.media-breakpoint ( max-767 ) {
+                    text-align: center;
+                    margin-bottom: 35px;
+                    img{
+                            max-width: 50%;
+                            margin-left: auto;
+                            margin-right: auto;
+                    }
+                    }
+                }
+                h2{
+                    font-size: clamp(1.438rem, 1.731vw + 1.048rem, 3.125rem);
+                }
+                .gdi-about-brands--slider-btn {
+                    margin-top: 48px;
+                    @include abstracts.media-breakpoint ( max-767 ) {
+                        margin-left: auto;
+                        margin-right: auto;
+                        margin-top: 35px;
+                        .wp-block-button{
+                            width: 100%;
+                            .wp-block-button__link{
+                                width: 100%;
+                            }
+                        }
+                    }
+                }
+                @include abstracts.media-breakpoint ( max-767 ) {
+                flex-basis: 100%;
+
+                h2 {
+                    text-align: center;
+                }
+                }
+
+            }
+
+            .gdi-about-brands--slider__right-col {
+                flex-basis: 50%;
+                align-self: flex-end;
+                @include abstracts.media-breakpoint ( max-767 ) {
+                    flex-basis: 100%;
+                }
+            }
+
+            @include abstracts.media-breakpoint ( max-767 ) {
+            flex-wrap: wrap;
+            }
+        }
+
+        .slick-list{
+            padding-bottom: 15px;
+        }
+
+        .slick-arrow{
+            width: 16px;
+            height: 28px;
+            &:before{
+                background-color: var(--our-brands-slider-icons-color);
+            }
+            @media only screen and (min-width: 1200px) { 
+                &.slick-next{
+                    right: -35px;
+                }
+                &.slick-prev{
+                    left: -35px;
+                }
+            }
+            &.slick-next{
+                right: -25px;
+            }
+            &.slick-prev{
+                left: -25px;
+            }
+        }
+
+        .slick-dots{
+            li {
+                button{
+                    &:before{
+                        background-color: var(--our-brands-slider-icons-color);
+                    }
+                }
+            }
+        }
+
+        &:not(.slick-initialized){
+            .gdi-about-brands--slider__item{
+                &:not(:first-child){
+                    display: none;
+                }
+            }
+        }
+    }
+}

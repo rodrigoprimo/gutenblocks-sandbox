@@ -1,0 +1,180 @@
+@use "../../scss/abstracts";
+
+.latest-news-section{
+    margin-bottom: var(--wp--custom--spacing--large-desktop);
+    @include abstracts.media-breakpoint ( max-1199 ) {
+        margin-bottom: var(--wp--custom--spacing--desktop);
+    }
+    @include abstracts.media-breakpoint ( max-991 ) {
+        margin-bottom: var(--wp--custom--spacing--tablet);
+    }
+    @include abstracts.media-breakpoint ( max-767 ) {
+        margin-bottom: var(--wp--custom--spacing--mobile);
+    }
+    &.has_bg_color{
+        padding: var(--wp--custom--spacing--large-desktop) 0;
+        @include abstracts.media-breakpoint ( max-1199 ) {
+            padding: var(--wp--custom--spacing--desktop) 0;
+        }
+        @include abstracts.media-breakpoint ( max-991 ) {
+            padding: var(--wp--custom--spacing--tablet) 0;
+        }
+        @include abstracts.media-breakpoint ( max-767 ) {
+            padding: var(--wp--custom--spacing--mobile) 0;
+        }
+    }
+
+    .container{
+        display: flex;
+        gap: 30px;
+        @include abstracts.media-breakpoint ( max-767 ) {
+            flex-direction: column;
+            gap: 0;
+        }
+
+        .section-top{
+            flex-shrink: 0;
+            @include abstracts.media-breakpoint ( max-767 ) {
+                align-self: center;
+            }
+            .section-heading{
+                margin-bottom: 6px;
+            }
+    
+            .arrow-link{
+                display: flex;
+                align-items: center;
+                &:after{
+                    content: "";
+                    width: 24px;
+                    height: 24px;
+                    mask-image: URL('~/src/blocks/choose-the-great-day-way/ic-arrow-right-orange.svg');
+                    mask-repeat: no-repeat;
+                    mask-size: contain;
+                    margin-left: 15px;
+                    background-color: var(--latest-news-link-icon-color);
+                }
+            }
+
+            & + .news-listing{
+                margin-top: 210px;
+                width: 100%;
+                @include abstracts.media-breakpoint ( max-1199 ) {
+                    margin-top: 150px;
+                }
+                @include abstracts.media-breakpoint ( max-991 ) {
+                    margin-top: 130px;
+                }
+                @include abstracts.media-breakpoint ( max-767 ) {
+                    margin-top: 40px;
+                }
+            }
+        }
+
+        .news-listing{
+            width: 100%;
+
+            .news{
+                display: flex;
+                justify-content: space-between;
+                gap: 15px;
+                @include abstracts.media-breakpoint ( max-767 ) {
+                    flex-direction: column;
+                }
+                &:not(:last-child){
+                    padding-bottom: 44px;
+                    margin-bottom: 44px;
+                    border-bottom: 1px solid var(--title-separator-color);
+                    @include abstracts.media-breakpoint ( max-767 ) {
+                        padding-bottom: 20px;
+                        margin-bottom: 20px;
+                    }
+                }
+                p{
+                    margin: 0;
+                    &.title{
+                        font-size: clamp(0.875rem, 0.986vw + 0.567rem, 1.75rem);
+                        font-weight: 600;
+                        line-height: 1.1;
+                        letter-spacing: 0.05em;
+                        color: var(--wp--preset--color--secondary);
+                        a{
+                            color: inherit;
+                        }
+                    }
+                    &.date{
+                        font-size: clamp(0.75rem, 1.127vw + 0.398rem, 1.75rem);
+                        font-weight: 400;
+                        line-height: 1.1;
+                        letter-spacing: 0.05em;
+                        color: var(--wp--preset--color--orange);
+                        word-break: keep-all;
+                        flex-shrink: 0;
+                    }
+                }
+            }
+        }
+    }
+
+    &.column-layout{
+        .latest-news-section-inner{
+            .container{
+                flex-direction: column;
+                gap: 0;
+
+                .section-top{
+                    .section-heading{
+                        text-align: center;
+                        margin-bottom: 48px;
+                        @include abstracts.media-breakpoint ( max-767 ) {
+                            margin-bottom: 35px;
+                        }
+                    }
+                }
+    
+                .news-listing{
+                    margin: 0 !important;
+                    gap: clamp(2.188rem, 2.691vw + 0.521rem, 3.75rem) clamp(2.188rem, 10.011vw - 4.013rem, 8rem);
+                    display: grid;
+                    grid-template-columns: repeat(2, 1fr);
+                    @include abstracts.media-breakpoint ( max-767 ) {
+                        grid-template-columns: repeat(1, 1fr);
+                    }
+    
+                    .news{
+                        flex-direction: column;
+                        gap: clamp(1.25rem, 1.615vw + 0.25rem, 2.188rem);
+                        padding-bottom: clamp(2.188rem, 2.691vw + 0.521rem, 3.75rem) !important;
+                        border-bottom: 1px solid var(--title-separator-color);
+                        margin-bottom: 0 !important;
+    
+                        p.date{
+                            letter-spacing: 0.05em;
+                            color: var(--wp--preset--color--darkgray);
+                        }
+    
+                        .arrow-link{
+                            display: flex;
+                            align-items: center;
+                            color: var(--wp--preset--color--secondary);
+                            font-weight: 600;
+                            a{
+                                color: inherit;
+                            }
+                            &:after{
+                                content: "";
+                                width: 24px;
+                                height: 24px;
+                                mask: URL('~/src/images/ic-arrow-right-orange.svg');
+                                mask-repeat: no-repeat;
+                                mask-size: contain;
+                                margin-left: 15px;
+                                background-color: var(--latest-news-link-icon-color);
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

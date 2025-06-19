@@ -1,0 +1,77 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"name": "great-day-improvements/hero-media-with-search",
+	"version": "0.1.0",
+	"title": "Hero Media with Search",
+	"category": "great-day-improvements",
+	"icon": "dashicons dashicons-align-pull-right great-day-improvements-block-icon",
+	"description": "A hero section with media and a search feature to find blog posts.",
+	"keywords": ["Hero", "Media", "Content", "Search"],
+	"supports": {
+	  "html": false
+	},
+	"textdomain": "great-day-improvements",
+	"attributes": {
+		"blockID": {
+			"type": "string",
+			"default": ""
+		},
+		"sectionTitle": {
+			"type": "string",
+			"default": ""
+		},
+		"sectionDesc": {
+			"type": "string",
+			"default": true
+		},
+		"showTitle": {
+			"type": "boolean",
+			"default": true
+		},
+		"showDesc": {
+			"type": "boolean",
+			"default": true
+		},
+		"showSearchField": {
+			"type": "boolean",
+			"default": true
+		},
+		"imageID": {
+			"type": "number",
+			"default": ""
+		},
+		"imageURL": {
+			"type": "string",
+			"default": ""
+		},
+		"imageAlt": {
+			"type": "string",
+			"default": ""
+		},
+		"imageWidth": {
+			"type": "number",
+			"default": ""
+		},
+		"imageHeight": {
+			"type": "number",
+			"default": ""
+		},
+		"headingColor": {
+			"type": "string",
+			"default": ""
+		},
+		"descColor": {
+			"type": "string",
+			"default": ""
+		},
+		"bgColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScript": [ "file:./view.js" ]
+}
+  

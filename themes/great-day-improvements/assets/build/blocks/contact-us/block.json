@@ -1,0 +1,78 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/contact-us",
+  "version": "0.1.0",
+  "title": "Contact Us",
+  "category": "great-day-improvements",
+  "icon": "format-status",
+  "description": "This block includes options to add contact details along with a contact form.",
+  "keywords": [
+    "Contact",
+    "Us",
+    "great-day-improvements"
+  ],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+    "contactContent": {
+      "type": "array",
+      "default": [
+        {
+          "imageID": "",
+          "imageURL": "",
+          "imageAlt": "",
+          "imageWidth": "",
+          "imageHeight": "",
+          "description": "",
+          "contact": "",
+          "location": "",
+          "showDescription": true,
+          "showImage": true,
+          "showLocation": true,
+          "showContact": true
+        }
+      ]
+    },
+    "layout": {
+      "type": "string",
+      "default": "2-column"
+    },
+    "showFormHeading": {
+      "type": "boolean",
+      "default": true
+    },
+    "showFormSubHeading": {
+      "type": "boolean",
+      "default": true
+    },
+    "formHeading": {
+      "type": "string",
+      "default": ""
+    },
+    "formSubHeading": {
+      "type": "string",
+      "default": ""
+    },
+    "descriptionColor": {
+      "type": "string",
+      "default": "var(--wp--preset--color--secondary)"
+    },
+    "formHeadingColor": {
+      "type": "string",
+      "default": "var(--wp--preset--color--secondary)"
+    },
+    "formDescriptionColor": {
+      "type": "string",
+      "default": "var(--wp--preset--color--gray)"
+    },
+    "contactDetailsTextColor": {
+      "type": "string",
+      "default": "var(--wp--preset--color--gray)"
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

@@ -1,0 +1,59 @@
+@use '../../scss/abstracts';
+.wp-block-great-day-improvements-video-slider {
+	.video-section {
+		padding: 60px 0;
+		.video-wrapper {
+			.wrapper__item {
+				video,
+				iframe {
+					position: relative;
+				}
+			}
+		}
+		.video-details-wrapper {
+			padding-top: 0;
+			height: auto;
+		}
+		.wrapper {
+			&__edits {
+				display: flex;
+				justify-content: center;
+				max-width: 710px;
+				margin: 0 auto 20px;
+				gap: 10px;
+				.move-item {
+					display: flex;
+					gap: 10px;
+				}
+			}
+		}
+		.wrapper__item--add {
+			display: flex;
+			justify-content: center;
+			margin-top: 50px;
+		}
+		.video-data-edit {
+			width: 100%;
+			padding: 10px;
+			.video-item-url {
+				padding: 8px 10px;
+				border: 1px solid abstracts.$link-theme-color;
+				border-radius: 3px;
+				margin-top: 15px;
+			}
+		}
+	}
+	.slick-current div .wrapper__item {
+		opacity: 1 !important;
+	}
+
+	.image-preview {
+		padding: 0 10px;
+	}
+
+	.video-wrapper:not(:has(.slick-slider)){
+		display: grid;
+		gap: 30px;
+		grid-template-columns: repeat(3, 1fr);
+	}
+}

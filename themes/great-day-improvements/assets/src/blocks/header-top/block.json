@@ -1,0 +1,31 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/header-top",
+  "version": "0.1.0",
+  "title": "Header Top",
+  "category": "great-day-improvements",
+  "icon": "editor-help",
+  "description": "false",
+  "keywords": [],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+		"blockID": {
+			"type": "string",
+			"default": ""
+		},
+		"images": {
+			"type": "array",
+			"default": []
+		},
+    "backgroundColor": {
+      "type": "string",
+      "default":""
+    }
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css"
+}

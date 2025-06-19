@@ -1,0 +1,23 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/social-share",
+  "version": "0.1.0",
+  "title": "Social-Share",
+  "category": "great-day-improvements",
+  "icon": "dashicons dashicons-share",
+  "description": "This block displays social share icons with links.",
+  "keywords": ["social", "share"],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+   "socialbgColor": {
+      "default": "",
+      "type": "string"
+   }
+  },
+  "editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css"
+}

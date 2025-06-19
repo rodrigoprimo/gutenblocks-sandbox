@@ -1,0 +1,674 @@
+@use "../../scss/abstracts";
+.megamenu {
+	padding: 10px 0;
+	.megamenu__wrap {
+		.megamenu__items {
+			display: flex;
+			flex-wrap: wrap;
+			margin: 0;
+			justify-content: space-evenly;
+			list-style: none;
+            padding: 0;
+            gap: 30px;
+
+            li.megamenu__item {
+                transition: all ease 0.3s;
+                position: relative;
+                > span {
+                    padding: 0 10px;
+                    display: inline-flex;
+                    transition: all ease-in-out 0.3s;
+                    font-size: 16px;
+                    transition: all ease 0.3s;
+                    cursor: pointer;
+                    -webkit-tap-highlight-color: transparent !important;
+                    color: var(--wp--preset--color--gray);
+                    align-items: center;
+                    font-weight: 600;
+                    text-transform: uppercase;
+
+                
+                    &::after {
+                        content: "";
+                        background-color: var(--wp--preset--color--gray);
+                        -webkit-mask: URL('~/src/blocks/megamenu-items/ic-arrow-down.svg');
+                        mask: URL('~/src/blocks/megamenu-items/ic-arrow-down.svg');
+                        display: inline-block;
+                        width: 15px;
+                        height: 10px;
+                        margin-left: 10px;
+                        vertical-align: middle;
+                        transition: all ease 0.2s;
+                        -webkit-mask-repeat: no-repeat;
+                        mask-repeat: no-repeat;
+                        -webkit-mask-position: center;
+                        mask-position: center;
+                        @include abstracts.media-breakpoint(max-1399) {
+                            height: 12px;
+                            margin-left: 10px;
+                        }
+                        @include abstracts.media-breakpoint(max-1199) {
+                            height: 20px;
+                            width: 15px;
+                            margin-left: 12px;
+                        }
+                        @include abstracts.media-breakpoint(max-991) {
+                            height: 11px;
+                            background-position: top;
+                            transform: rotate(270deg);
+                            position: absolute;
+                            right: 0;
+                            background-color: currentColor;
+                        }
+                    }
+                    .subarrow {
+                        display: none;
+                    }
+                    a {
+                        color: currentColor;
+                    }
+                    @include abstracts.media-breakpoint(max-991) {
+                       
+                        .subarrow {
+                            display: block;
+                            &::after {
+                                width: 11px;
+                                height: 17px;
+                                background-position: center;
+                            }
+                        }
+                    }
+                    @include abstracts.media-breakpoint(max-1199) {
+                        font-size: 0.8rem;
+                    }
+                    @include abstracts.media-breakpoint(max-991) {
+                        font-size: 24px;
+                        padding: 15px 0;
+                        width: 100%;
+                        display: inline-flex;
+                        align-items: center;
+                        line-height: 21.6px;
+                        text-transform: capitalize;
+                       
+                    }
+                }
+                &.active {
+                    a,
+                    span {
+                        cursor: pointer;
+                        color: var(--wp--preset--color--secondary);
+                        transition: all ease 0.3s;
+                    }
+                    >span {
+                        &::after {
+                            transform: rotate(180deg);
+                            mask-position: center;
+                            background-color:  var(--wp--preset--color--secondary);
+
+                            @include abstracts.media-breakpoint(max-991) {
+                                transform: rotate(-270deg);
+                                right: 100%;
+                            }
+                        }
+                    }
+                    @include abstracts.media-breakpoint(max-991) {
+                        padding-left: 20px;
+                    }
+                    
+                }
+                &.no-submenu {
+                    span {
+                        &::after {
+                            display: none;
+                        }
+                    }
+                }
+                &::after {
+                    content: "";
+                    height: 40px;
+                    height: var(
+                        --menu-space-below
+                    ); // Adjusted this variable through javascript.
+                    width: 100%;
+                    position: absolute;
+                    top: 100%;
+                    left: 0;
+                    @include abstracts.media-breakpoint(max-991) {
+                        height: 0;
+                    }
+                }
+                @include abstracts.media-breakpoint(max-991) {
+                    padding: 10px 0;
+                    border-bottom: 0.5px solid var(--wp--preset--color--gray);
+
+                    &:last-of-type {
+                        border-bottom: 0;
+                    }
+
+                    .megamenu__content {
+                        display: none;
+                    }
+                }
+            }
+			
+            @include abstracts.media-breakpoint(max-1199) { 
+                gap: 10px;
+                justify-content: center;
+            }
+
+			@include abstracts.media-breakpoint(max-991) { 
+                padding: 0 30px;
+            }
+
+            &.submenuitem-active {
+
+                position: relative;
+                @include abstracts.media-breakpoint(max-991) { 
+                   li.megamenu__item {
+                        display: none;
+                        .megamenu__content { 
+                            position: absolute;
+                            top: 100%;
+                            right: -100%; 
+                            background-color: var(--wp--preset--color--white); /* Background color for visibility */
+                            transition: right 0.3s ease; /* Smooth sliding effect */
+                            z-index: 10;
+                            display: flex;
+                            flex-direction: column;
+                        }
+
+                        &.active {
+                            display: block;
+                            border-bottom: 0;
+                            transition: all 0.3s ease;
+
+                            .megamenu__content {
+                                right: 0;
+                                width: 100%; 
+                                height: 100%;
+                            }
+                        }
+                   }
+                }
+            }
+
+            &.has-inner-submenu-active {
+                @include abstracts.media-breakpoint(max-991) { 
+                    li.megamenu__item {
+                        &.active {
+                            > span {
+                                display: none;
+                                padding: 0;
+                            }
+                        }
+                    }
+                }
+            }
+		}
+	}
+	.megamenu__body {
+		position: absolute;
+		left: 0;
+		width: 100vw;
+		z-index: 9;
+		opacity: 0;
+		transition: transform 0.3s ease;
+		transform: rotateX(90deg);
+		transform-origin: top center;
+		visibility: hidden;
+
+		&.visible-content {
+			visibility: visible;
+			opacity: 1;
+			transform: scaleY(1);
+            border-top: 1px solid var(--wp--preset--color--secondary);
+		}
+
+        &.subchild-active {
+            width: auto;
+            min-width: 250px;
+        }
+
+		.megamenu__body-container {
+			background-color: #fff;
+			padding-right: var(--wp--style--root--padding-right);
+			padding-left: var(--wp--style--root--padding-left);
+			box-shadow:
+				0 2px 2px 0 rgb(0 0 0 / 14%),
+				0 3px 1px -2px rgb(0 0 0 / 20%),
+				0 1px 5px 0 rgb(0 0 0 / 12%);
+			.megamenu__content {
+				padding: 57px 0 60px;
+				max-width: var(--wp--style--global--content-size);
+				background-color: #fff;
+				margin: 0 auto;
+				display: none;
+				transition: all 0.4s ease;
+				opacity: 0;
+
+				&.empty-content {
+					display: none !important;
+				}
+
+				&.submenu-active {
+					opacity: 1;
+					display: block;
+				}
+
+                &.single-sub-child {
+                    padding: 15px 0;
+
+                    ul.megamenu__content-singlemenu-link {
+                        list-style: none;
+
+                        li {
+                            margin-bottom: 10px;
+                            padding: 10px;
+                            cursor: default;
+
+                            a {
+                                color: currentColor;
+                            }
+
+                            &:hover {
+                                color: var(--wp--preset--color--secondary);
+                            }
+                        }
+                    }
+                }
+
+				.megamenu__content-body {
+					&.is-visible {
+						display: flex;
+						align-items: center;
+						flex-wrap: wrap;
+						align-items: stretch;
+					}
+                    .megamenu-content-block {
+                        width: 100%;
+                    }
+
+                    .megamenu__content-body--wrapper {
+                        display: flex;
+                        flex-wrap: nowrap;
+                        width: 100%;
+                        .megamenu__content-body-column1 {
+                            flex-basis: 30%;
+                            padding-right: 3rem;
+                            border-right: 1px solid var(--wp--preset--color--darkgray);
+
+                            .menu-links__row {
+                                list-style: none;
+
+                                li {
+                                    font-size: var(--wp--custom--typography--font-size--heading-3);
+                                    line-height: var(--wp--custom--typography--line-height--heading-3);
+                                    font-family: var(--wp--preset--font-family--primary);
+                                    margin-bottom: 2.2rem;
+                                    cursor: pointer;
+                                    font-weight: 500;
+
+                                    a {
+                                        color: currentColor;
+                                    }
+
+                                    &:hover {
+                                        color: var(--wp--preset--color--secondary);
+                                    }
+                                    &::after {
+                                        content: "";
+                                        background-color: currentColor;
+                                        -webkit-mask: URL('~/src/blocks/megamenu-items/ic-arrow-down.svg');
+                                        mask: URL('~/src/blocks/megamenu-items/ic-arrow-down.svg');
+                                      
+                                        width: 21px;
+                                        height: 19px;
+                                        margin-left: 10px;
+                                        vertical-align: middle;
+                                        transition: all ease 0.2s;
+                                        -webkit-mask-repeat: no-repeat;
+                                        mask-repeat: no-repeat;
+                                        -webkit-mask-position: center;
+                                        mask-position: center;
+                                        transform: rotate(270deg);
+                                        display: none;
+                                    }
+
+                                    &.active {
+                                        color: var(--wp--preset--color--secondary);
+
+                                        &::after {
+                                            display: inline-block;
+                                            background-color: currentColor;
+                                        }
+                                    }
+                                }
+                            }
+    
+                        }
+                        .megamenu__content-body-column2 {
+                            flex-basis: 70%;
+                            padding-left: 5rem;
+                            position: relative;
+                            
+                            .submenu-item-images-with-link {
+                                display: none;
+                                &.active{
+                                    display: block;
+
+                                    .images-container {
+                                        display: block;
+                                        width: 100%;
+                                        margin-bottom: 20px;
+                                        position: relative;
+                                        padding-top: 27%;
+                                        // max-width: 60%;
+                                        img {
+                                            display: none;
+                                            transition: opacity 0.3s ease; 
+    
+                                            &.active {
+                                                display: block; 
+                                                border-radius: 5px;
+                                                width: 100%;
+                                                height: 100%;
+                                                -o-object-fit: cover;
+                                                object-fit: cover;
+                                                position: absolute;
+                                                left: 0;
+                                                top: 0;
+                                            }
+                                        }
+                                       
+                                    }
+                                    .text-container {
+                                        display: flex;
+                                        flex-direction: column;
+                                        gap: 7px;
+                                        transition: all ease .3s;
+                                        .text-item {
+                                            transition: all ease .3s;
+                                            cursor: pointer;
+                                            a {
+                                                color: currentColor;
+                                            }
+
+                                            &:hover {
+                                                font-weight: 600;
+                                                color: var(--wp--preset--color--secondary);
+                                            }
+                                            &::after {
+                                                content: "";
+                                                background-color: currentColor;
+                                                -webkit-mask: URL('~/src/blocks/megamenu-items/ic-arrow-down.svg');
+                                                mask: URL('~/src/blocks/megamenu-items/ic-arrow-down.svg');
+                                              
+                                                width: 15px;
+                                                height: 10px;
+                                                margin-left: 10px;
+                                                vertical-align: middle;
+                                                transition: all ease 0.2s;
+                                                -webkit-mask-repeat: no-repeat;
+                                                mask-repeat: no-repeat;
+                                                -webkit-mask-position: center;
+                                                mask-position: center;
+                                                transform: rotate(270deg);
+                                                display: inline-block;
+                                            }
+
+                                            &.active {
+                                                font-weight: 600;
+                                                color: var(--wp--preset--color--secondary);
+                                            }
+                                        }
+                                    }
+                                }
+                                
+                            }
+                            .submenu-item-images {
+                                display: none;
+                                    &.active{
+                                        display: block;
+                                    .images-container {
+                                        display: grid;
+                                        grid-template-columns: repeat(3, 1fr);
+                                        gap: 50px;
+                                        justify-content: center;
+                                        align-items: center;
+
+                                        img {
+                                            max-width: 200px;
+                                            width: 100%;
+                                            height: auto;
+                                            filter: grayscale(100%);
+                                            -webkit-filter: grayscale(100%);
+                                        }
+
+                                        &:has(img:first-of-type:last-of-type){
+                                            grid-template-columns: repeat(1, 1fr);
+                                            img {
+                                                max-width: 100%;
+                                                object-fit: cover;
+                                                height: 100%;
+                                                width: 100%;
+                                                filter: none;
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+
+                            
+    
+                            .menu-links__row {
+                                list-style: none;
+                                padding-left: 0;
+
+                                .menu-links__item{
+                                    position: relative;
+                                    .submenu-item-wrapper {
+                                        position: absolute;
+                                        left: 50%;
+                                        top: 60px;
+                                        width: 100%;
+                                        transform: translate(0, -50%);
+                                        max-width: 50%;
+                                    
+                                    }
+                                }
+
+                               
+                            }
+                            &:empty {
+                                border-right: 0;
+                            }
+                        }
+
+                        &.layout-2 {
+                            display: flex;
+                            flex-wrap: wrap;
+
+                            .megamenu__content-body-column1 {
+                                padding-right: 3.125rem;
+                                flex-basis: 45%;
+                                //border-right: 0;
+
+                                .layout-2-menu__links-wrapper {
+                                    list-style: none;
+                                    li {
+                                       
+                                        font-family: var(--wp--preset--font-family--primary);
+                                        margin-bottom: 2.2rem;
+                                        cursor: pointer;
+                                        font-weight: 500;
+                                        font-size: var(--wp--custom--typography--font-size--heading-3);
+                                        line-height: var(--wp--custom--typography--line-height--heading-3);
+                                        
+                                        a {
+                                            color: currentColor;
+                                        }
+    
+                                        &:hover {
+                                            color: var(--wp--preset--color--secondary);
+                                        }
+                                       
+                                        span {
+                                            &::after {
+                                                content: "";
+                                                background-color: currentColor;
+                                                -webkit-mask: URL('~/src/blocks/megamenu-items/ic-arrow-down.svg');
+                                                mask: URL('~/src/blocks/megamenu-items/ic-arrow-down.svg');
+                                                width: 21px;
+                                                height: 19px;
+                                                margin-left: 10px;
+                                                vertical-align: middle;
+                                                transition: all ease 0.2s;
+                                                -webkit-mask-repeat: no-repeat;
+                                                mask-repeat: no-repeat;
+                                                -webkit-mask-position: center;
+                                                mask-position: center;
+                                                transform: rotate(270deg);
+                                                display: none;
+                                            }
+                                        }
+
+                                        &.active {
+                                            color: var(--wp--preset--color--secondary);
+                                            span {
+                                                &::after {
+                                                    display: inline-block;
+                                                    background-color: currentColor;
+                                                }
+                                            }
+                                        }
+
+                                        .informative-title-wrapper {
+                                            display: flex;
+                                            gap: 10px;
+                                            width: 100%;
+                                            align-items: center;
+                                            margin-top: 10px;
+
+                                            span {
+                                                text-transform: capitalize;
+                                                font-size: 1rem;
+
+                                                &::after {
+                                                    display: none;
+                                                }
+                                            }
+
+                                            .info-dot-separator {
+                                                background-color: currentColor;
+                                                height: 8px;
+                                                width: 8px;
+                                                margin: 0 5px;
+                                                border-radius: 50%;
+                                                display: inline-flex;
+                                                align-self: center;
+                                            }
+                                        }
+                                       
+                                    }
+                                }
+                            }
+
+                            .megamenu__content-body-column2 {
+                                padding-left: 2.125rem;
+                                flex-basis: 55%;
+                                .proj-informative-title {
+                                    margin-bottom: 15px;
+                                    font-size: var(--wp--custom--typography--font-size--heading-4);
+                                    color: var(--wp--preset--color--black);
+                                    text-transform: capitalize;
+                                    font-family: var(--wp--preset--font-family--primary-body);
+                                    font-weight: 600;
+                                    letter-spacing: 0.08px;
+                                    display: block;
+                                }
+                                .images-container {
+                                    display: block;
+                                    width: 100%;
+                                    margin-bottom: 20px;
+                                    position: relative;
+                                    padding-top: 31%;
+                                    img {
+                                        display: none;
+                                        transition: opacity 0.3s ease; 
+                                        &.hidden {
+                                            opacity: 0;
+                                        }
+                                        &.active {
+                                            display: block; 
+                                            border-radius: 5px;
+                                            width: 100%;
+                                            height: 100%;
+                                            -o-object-fit: cover;
+                                            object-fit: cover;
+                                            position: absolute;
+                                            left: 0;
+                                            top: 0;
+                                            opacity: 1;
+                                        }
+                                    }
+                                   
+                                }
+                               
+                               
+                                .text-container {
+                                    display: flex;
+                                    flex-direction: column;
+                                    gap: 7px;
+                                    transition: all ease .3s;
+                                    .text-item {
+                                        transition: all ease .3s;
+                                        cursor: pointer;
+                                        a {
+                                            color: currentColor;
+                                        }
+
+                                        &::after {
+                                            content: "";
+                                            background-color: currentColor;
+                                            -webkit-mask: URL('~/src/blocks/megamenu-items/ic-arrow-down.svg');
+                                            mask: URL('~/src/blocks/megamenu-items/ic-arrow-down.svg');
+                                          
+                                            width: 15px;
+                                            height: 10px;
+                                            margin-left: 10px;
+                                            vertical-align: middle;
+                                            transition: all ease 0.2s;
+                                            -webkit-mask-repeat: no-repeat;
+                                            mask-repeat: no-repeat;
+                                            -webkit-mask-position: center;
+                                            mask-position: center;
+                                            transform: rotate(270deg);
+                                            display: inline-block;
+                                        }
+
+                                        &.active,
+                                        &:hover {
+                                            color: var(--wp--preset--color--secondary);
+                                            font-weight: 600;
+                                        }
+                                    }
+                                }
+                            }
+
+                            .column2 ul.layout-2-menu__content-wrapper > li {
+                                display: none;
+                            }
+                            
+                            /* Show the active content */
+                            .column2 ul.layout-2-menu__content-wrapper > li.active {
+                                display: block;
+                            }
+                        }
+                    }
+                   
+				}
+			}
+		}
+	}
+
+}

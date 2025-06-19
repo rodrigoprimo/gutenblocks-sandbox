@@ -1,0 +1,114 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/latest-news",
+  "version": "0.1.0",
+  "apiVersion": 3,
+  "title": "Latest News",
+  "category": "great-day-improvements",
+  "icon": "dashicons dashicons-groups great-day-improvements-block-icon",
+  "description": "This block display latest news",
+  "keywords": [
+    "latest",
+    "news",
+    "press",
+    "release"
+  ],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+    "layout": {
+      "type": "string",
+      "default": ""
+    },
+    "heading": {
+      "type": "string",
+      "default": "Latest News"
+    },
+    "orderBy": {
+      "type": "string",
+      "default": "date_desc"
+    },
+    "excludeSticky": {
+      "type": "boolean",
+      "default": false
+    },
+    "service": {
+      "type": "object",
+      "default": {
+        "value": null,
+        "label": null
+      }
+    },
+    "brand": {
+      "type": "object",
+      "default": {
+        "value": null,
+        "label": null
+      }
+    },
+    "location": {
+      "type": "object",
+      "default": {
+        "value": null,
+        "label": null
+      }
+    },
+    "btnText": {
+      "type": "string",
+      "default": "All Press Releases"
+    },
+    "linkText": {
+      "type": "string",
+      "default": "Read full press statement"
+    },
+    "showHeading": {
+      "type": "boolean",
+      "default": true
+    },
+    "showBtn": {
+      "type": "boolean",
+      "default": true
+    },
+    "bgColor": {
+      "type": "string",
+      "default": ""
+    },
+    "headingColor": {
+      "type": "string",
+      "default": ""
+    },
+    "linkColor": {
+      "type": "string",
+      "default": ""
+    },
+    "titleColor": {
+      "type": "string",
+      "default": ""
+    },
+    "dateColor": {
+      "type": "string",
+      "default": ""
+    },
+    "separatorColor": {
+      "type": "string",
+      "default": ""
+    },
+    "postLimit": {
+      "type": "number",
+      "default": 5
+    },
+    "htmlAnchor": {
+      "type": "string",
+      "default": ""
+    },
+    "linkIconColor": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

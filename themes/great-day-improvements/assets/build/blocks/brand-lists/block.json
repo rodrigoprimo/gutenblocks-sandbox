@@ -1,0 +1,49 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/brand-lists",
+  "version": "0.1.0",
+  "apiVersion": 3,
+  "title": "Brand Logos Carousel",
+  "category": "great-day-improvements",
+  "description": "Showcase a list of all brands, perfect for use in header or top sections of your website.",
+  "icon": "dashicons dashicons-screenoptions great-day-improvements-block-icon",
+  "keywords": [
+    "Brand",
+    "List",
+    "Company"
+  ],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+    "blockID": {
+      "type": "string",
+      "default": ""
+    },
+    "brands": {
+      "type": "array",
+      "default": []
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": ""
+    },
+    "linkTarget": {
+      "type": "boolean",
+      "default": true
+    },
+    "autoPlay": {
+      "type": "boolean",
+      "default": true
+    },
+    "arrowVisibility": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js"
+}

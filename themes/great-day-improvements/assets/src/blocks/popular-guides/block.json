@@ -1,0 +1,84 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/popular-guides",
+  "version": "0.1.0",
+  "title": "Popular Guides",
+  "category": "great-day-improvements",
+  "icon": "dashicons dashicons-nametag",
+  "description": "This block useful to display popular guides",
+  "keywords": [ "Popular", "Guides", "Popular Guides" ],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+    "heading": {
+			"type": "string",
+			"default": "Popular Guides"
+		},
+    "postLimit": {
+			"type": "number",
+			"default": 3
+		},
+    "orderBy": {
+			"type": "string",
+			"default": "random"
+		},
+    "service": {
+			"type": "object",
+			"default": {
+				"value": null,
+				"label": null
+			}
+		},
+		"brand": {
+			"type": "object",
+			"default": {
+				"value": null,
+				"label": null
+			}
+		},
+		"location": {
+			"type": "object",
+			"default": {
+				"value": null,
+				"label": null
+			}
+		},
+    "showHeading": {
+      "type": "boolean",
+			"default": true
+    },
+    "sectionBgColor": {
+      "type": "string",
+			"default": ""
+    },
+    "headingColor": {
+      "type": "string",
+			"default": ""
+    },
+    "cardBgColor": {
+      "type": "string",
+			"default": ""
+    },
+    "titleColor": {
+      "type": "string",
+			"default": ""
+    },
+    "labelBgColor": {
+      "type": "string",
+			"default": ""
+    },
+    "labelColor": {
+      "type": "string",
+			"default": ""
+    },
+    "linkIconColor": {
+        "type": "string",
+        "default": ""
+      }
+  },
+  "editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css"
+}

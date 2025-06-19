@@ -1,0 +1,118 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/choose-the-great-day-way",
+  "version": "0.1.0",
+  "apiVersion": 3,
+  "title": "Great Day Way",
+  "category": "great-day-improvements",
+  "icon": "dashicons dashicons-groups great-day-improvements-block-icon",
+  "description": "The choose the great day way block includes galleries & case studies.",
+  "keywords": [
+    "choose",
+    "great",
+    "day",
+    "way",
+    "galleries",
+    "case studies"
+  ],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+    "blockID": {
+      "type": "string",
+      "default": ""
+    },
+    "editMode": {
+      "type": "boolean",
+      "default": true
+    },
+    "heading": {
+      "type": "string",
+      "default": ""
+    },
+    "subHeading": {
+      "type": "string",
+      "default": ""
+    },
+    "btnText": {
+      "type": "string",
+      "default": ""
+    },
+    "btnBgColor": {
+      "type": "string",
+      "default": ""
+    },
+    "btnTxtColor": {
+      "type": "string",
+      "default": ""
+    },
+    "showHeading": {
+      "type": "boolean",
+      "default": true
+    },
+    "showsubHeading": {
+      "type": "boolean",
+      "default": true
+    },
+    "showBtn": {
+      "type": "boolean",
+      "default": true
+    },
+    "headingColor": {
+      "type": "string",
+      "default": ""
+    },
+    "subHeadingColor": {
+      "type": "string",
+      "default": ""
+    },
+    "cards": {
+      "type": "array",
+      "default": [
+        {
+          "type": "manual",
+          "postType": "projects",
+          "heading": "",
+          "title": "",
+          "image": {},
+          "description": "",
+          "serviceType": null,
+          "brand": null,
+          "location": null,
+          "post": null,
+          "linkText": "View Details",
+          "bgColor": "",
+          "headingColor": "",
+          "titleColor": "",
+          "descColor": "",
+          "linkColor": "",
+          "linkIconColor": ""
+        },
+        {
+          "type": "dynamic",
+          "postType": "projects",
+          "heading": "",
+          "title": "",
+          "image": {},
+          "description": "",
+          "serviceType": null,
+          "brand": null,
+          "location": null,
+          "post": null,
+          "linkText": "View Details",
+          "bgColor": "",
+          "headingColor": "",
+          "titleColor": "",
+          "descColor": "",
+          "linkColor": "",
+          "linkIconColor": ""
+        }
+      ]
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

@@ -1,0 +1,97 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/media-with-text",
+  "version": "0.1.0",
+  "title": "Video With Text",
+  "category": "great-day-improvements",
+  "icon": "media-text",
+  "description": "Set video and words side-by-side for a richer layout.",
+  "keywords": [
+    "media",
+    "text",
+    "embed",
+    "static",
+    "video",
+    "great-day-improvements"
+  ],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+    "isSubHeadingVisible": {
+      "type": "boolean",
+      "default": true
+    },
+    "isVideoEnabled": {
+      "type": "boolean",
+      "default": false
+    },
+    "subHeading": {
+      "type": "string",
+      "default": ""
+    },
+    "description": {
+      "type": "string",
+      "default": ""
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": ""
+    },
+    "headingColor": {
+      "type": "string",
+      "default": ""
+    },
+    "descriptionColor": {
+      "type": "string",
+      "default": ""
+    },
+    "thumbnailID": {
+      "type": "number",
+      "default": 0
+    },
+    "thumbnailURL": {
+      "type": "string",
+      "default": ""
+    },
+    "mediaID": {
+      "type": "number",
+      "default": 0
+    },
+    "mediaURL": {
+      "type": "string",
+      "default": ""
+    },
+    "mediaMime": {
+      "type": "string",
+      "default": ""
+    },
+    "mediaType": {
+      "type": "string",
+      "default": ""
+    },
+    "mediaAlt": {
+      "type": "string",
+      "default": ""
+    },
+    "mediaWidth": {
+      "type": "number",
+      "default": ""
+    },
+    "mediaHeight": {
+      "type": "number",
+      "default": ""
+    },
+    "videoEmbedURL": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "viewScript": [
+    "file:./view.js"
+  ],
+  "style": "file:./style-index.css"
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/header-bottom",
+  "version": "0.1.0",
+  "title": "Header Bottom",
+  "category": "great-day-improvements",
+  "icon": "admin-site",
+  "description": "This block is for the Site Header ",
+  "keywords": [
+    "menu",
+    "site-header",
+    "great-day-improvements"
+  ],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+    "showLogo": {
+      "type": "boolean",
+      "default": true
+    },
+    "showSocialIcons": {
+      "type": "boolean",
+      "default": true
+    },
+    "showFacebook": {
+      "type": "boolean",
+      "default": true
+    },
+    "showLinkedIn": {
+      "type": "boolean",
+      "default": true
+    },
+    "showQuoteButton": {
+      "type": "boolean",
+      "default": true
+    },
+    "buttonText": {
+      "type": "string",
+      "default": ""
+    },
+    "buttonBgColor": {
+      "type": "string",
+      "default": ""
+    },
+    "buttonTextColor": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

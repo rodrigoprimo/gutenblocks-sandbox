@@ -1,0 +1,175 @@
+@use "../../scss/abstracts";
+
+.media-text-section{
+    margin-bottom: var(--wp--custom--spacing--large-desktop);
+    @include abstracts.media-breakpoint ( max-1199 ) {
+        margin-bottom: var(--wp--custom--spacing--desktop);
+    }
+    @include abstracts.media-breakpoint ( max-991 ) {
+        margin-bottom: var(--wp--custom--spacing--tablet);
+    }
+    @include abstracts.media-breakpoint ( max-767 ) {
+        margin-bottom: var(--wp--custom--spacing--mobile);
+    }
+    .media-text-inner{
+        display: flex;
+        gap: 100px;
+        .left-part{
+            width: calc(50% - 50px);
+
+            @include abstracts.media-breakpoint ( max-767 ) {
+                width: 100%;
+            }
+        }
+        .right-part{
+            width: calc(50% - 50px);
+            align-self: center;
+
+            @include abstracts.media-breakpoint ( max-767 ) {
+                width: 100%;
+            }
+        }
+
+        @include abstracts.media-breakpoint ( max-767 ) {
+           flex-wrap: wrap;
+           gap: 35px;
+        }
+    }
+    &.layout1{
+        .left-part{
+            position: relative;
+            padding-left: 48px;
+            &::before{
+                content: "";
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: calc(100% - 48px);
+                height: calc(100% - 48px);
+                background: var(--shape-color);
+                -webkit-clip-path: polygon(50% 0, 100% 46%, 100% 100%, 0 100%, 0 46%);
+                clip-path: polygon(50% 0, 100% 46%, 100% 100%, 0 100%, 0 46%);
+            }
+            img{
+                -webkit-clip-path: polygon(50% 0, 100% 46%, 100% 100%, 0 100%, 0 46%);
+                clip-path: polygon(50% 0, 100% 46%, 100% 100%, 0 100%, 0 46%);
+                display: block;
+            }
+        }
+        .right-part{
+            align-self: flex-end;
+        }
+    }
+    &.layout3 {
+        .media-text-inner {
+            flex-direction: row-reverse;
+
+            @include abstracts.media-breakpoint ( max-767 ) {
+               flex-wrap: wrap;
+               flex-direction: column;
+            }
+        }
+        .left-part{
+            position: relative;
+            padding-left: 48px;
+            &::before{
+                content: "";
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: calc(100% - 48px);
+                height: calc(100% - 48px);
+                background: var(--shape-color);
+                -webkit-clip-path: polygon(50% 0, 100% 46%, 100% 100%, 0 100%, 0 46%);
+                clip-path: polygon(50% 0, 100% 46%, 100% 100%, 0 100%, 0 46%);
+            }
+            img{
+                -webkit-clip-path: polygon(50% 0, 100% 46%, 100% 100%, 0 100%, 0 46%);
+                clip-path: polygon(50% 0, 100% 46%, 100% 100%, 0 100%, 0 46%);
+                display: block;
+            }
+            @include abstracts.media-breakpoint ( max-767 ) {
+               padding-left: 20px;
+               width: 100%;
+            }
+
+        }
+        .right-part{
+            align-self: flex-end;
+
+            @include abstracts.media-breakpoint ( max-767 ) {
+                width: 100%;
+             }
+        }
+    }
+    &.layout4 {
+        .media-text-inner {
+            flex-direction: row-reverse;
+
+            @include abstracts.media-breakpoint ( max-767 ) {
+                flex-wrap: wrap;
+                flex-direction: column;
+            }
+
+            .left-part{
+                @include abstracts.media-breakpoint ( max-767 ) {
+                    order: 2;
+                }
+            }
+            .right-part{
+                @include abstracts.media-breakpoint ( max-767 ) {
+                    order: 1;
+                }
+            }
+        }
+    }
+
+    &.layout5 {
+        .media-text-inner {
+            flex-wrap: wrap;
+            gap: 48px;
+
+            @include abstracts.media-breakpoint ( max-767 ) {
+               flex-wrap: wrap;
+               flex-direction: column;
+            }
+        }
+        .left-part {
+            width: 100%;
+            order: 2;
+            img {
+                width: 100%;
+            }
+        }
+        .right-part {
+            width: 100%;
+            order: 1;
+            max-width: 50rem;
+
+            @include abstracts.media-breakpoint ( max-1199 ) {
+                max-width: 40rem;
+            }
+
+            @include abstracts.media-breakpoint ( max-991 ) {
+                max-width: 30rem;
+            }
+
+            @include abstracts.media-breakpoint ( max-767 ) {
+                max-width: 100%;
+            }
+        }
+    }
+
+    &.has_bg_color{
+        padding: 120px 0;
+        @include abstracts.media-breakpoint ( max-1199 ) {
+            padding: 80px 0;
+        }
+        @include abstracts.media-breakpoint ( max-991 ) {
+            padding: 60px 0;
+        }
+        @include abstracts.media-breakpoint ( max-767 ) {
+            padding: 40px 0;
+        }
+    }
+}

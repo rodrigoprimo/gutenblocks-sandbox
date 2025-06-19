@@ -1,0 +1,11 @@
+/**
+ * All of the code for your public-facing JavaScript source
+ * should reside in this file.
+ *
+ * @package Howmet-Core
+ **/
+
+( function ( $ ) {
+	'use strict';
+
+})( jQuery );

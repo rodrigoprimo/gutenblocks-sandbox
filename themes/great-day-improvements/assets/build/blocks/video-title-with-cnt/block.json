@@ -1,0 +1,106 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/video-title-with-cnt",
+  "version": "0.1.0",
+  "title": "Video Title With Content",
+  "category": "great-day-improvements",
+  "icon": "media-text",
+  "description": "Set video and text side-by-side for a richer layout.",
+  "keywords": [],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "default": ""
+    },
+    "description": {
+      "type": "string",
+      "default": ""
+    },
+    "headingColor": {
+      "type": "string",
+      "default": ""
+    },
+    "descriptionColor": {
+      "type": "string",
+      "default": ""
+    },
+    "isHeadingVisible": {
+      "type": "boolean",
+      "default": true
+    },
+    "isVideoEnabled": {
+      "type": "boolean",
+      "default": false
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": ""
+    },
+    "thumbnailID": {
+      "type": "number",
+      "default": 0
+    },
+    "thumbnailURL": {
+      "type": "string",
+      "default": ""
+    },
+    "mediaID": {
+      "type": "number",
+      "default": 0
+    },
+    "mediaURL": {
+      "type": "string",
+      "default": ""
+    },
+    "mediaMime": {
+      "type": "string",
+      "default": ""
+    },
+    "mediaType": {
+      "type": "string",
+      "default": ""
+    },
+    "mediaAlt": {
+      "type": "string",
+      "default": ""
+    },
+    "mediaWidth": {
+      "type": "number",
+      "default": ""
+    },
+    "mediaHeight": {
+      "type": "number",
+      "default": ""
+    },
+    "videoEmbedURL": {
+      "type": "string",
+      "default": ""
+    },
+    "listItem": {
+      "type": "array",
+      "default": []
+    },
+    "listTitleColor": {
+      "type": "string",
+      "default": ""
+    },
+    "listDescColor": {
+      "type": "string",
+      "default": ""
+    },
+    "listBorderColor": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": [
+    "file:./view.js"
+  ]
+}

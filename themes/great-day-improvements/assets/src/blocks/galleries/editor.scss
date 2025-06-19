@@ -1,0 +1,44 @@
+.gdi_gallery {
+    .gdi_gallery__main {
+        .gdi_gallery__item {
+            position: relative;
+            .item-action-wrap {
+                left: 0;
+                position: absolute;
+                top: 0;
+                width: 100%;
+            }
+
+            .image-controls {
+                right: 6px;
+                text-align: right;
+                top: 6px;
+                transform: translate(0);
+                z-index: 3;
+            }
+
+            .gdi_gallery__media {
+                &:not(.image-preview){
+                    align-items: center;
+                    background-color: #f7f7f7;
+                    display: flex;
+                    flex-wrap: wrap;
+                    justify-content: center;
+                    padding: 40px 30px;
+                    > div {
+                        max-width: 600px;
+                        width: 100%;
+                    }
+                }
+            }
+
+            .upload-button-wrap {
+                margin: 0 0 30px;
+                width: 100%;
+                .components-button{
+                    padding: revert;
+                }
+            }
+        }
+    }
+}

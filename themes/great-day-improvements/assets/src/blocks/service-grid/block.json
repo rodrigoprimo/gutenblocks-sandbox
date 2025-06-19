@@ -1,0 +1,74 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/service-grid",
+  "version": "0.1.0",
+  "title": "Service Grid",
+  "category": "great-day-improvements",
+  "icon": "columns",
+  "description": "Grid layout that showcases individual service cards with an image, title, and description",
+  "keywords": [
+    "Image",
+		"text",
+		"Grid",
+		"Cards",
+    "Services",
+    "great-day-improvemnets"
+  ],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+      "sectionId": {
+        "type": "string",
+        "default": ""
+      },
+      "enableTitleArrow": {
+        "type": "boolean",
+        "default": true
+		  },
+      "bgColor": {
+        "type": "string",
+        "default": ""
+		  },
+      "headingColor": {
+        "type": "string",
+        "default": ""
+		  },
+      "titleColor": {
+        "type": "string",
+        "default": ""
+		  },
+      "descriptionColor": {
+        "type": "string",
+        "default": ""
+		  },
+      "columns": {
+        "type": "number",
+        "default": 2
+      },
+      "heading": {
+        "type": "string",
+        "default": ""
+      },
+      "cards": {
+        "type": "array",
+        "default": []
+      },
+      "showHeading": {
+        "type": "boolean",
+        "default": true
+      },
+      "headingAlign": {
+        "type": "string",
+        "default": "center"
+      },
+      "htmlAnchor": {
+        "type": "string",
+        "default": ""
+      }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+	"style": "file:./style-index.css"
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "great-day-improvements/how-to-guides",
+  "version": "0.1.0",
+  "title": "How to Guides",
+  "category": "great-day-improvements",
+  "icon": "dashicons dashicons-nametag",
+  "description": "This block useful to display guides",
+  "keywords": [
+    "How",
+    "to",
+    "Guides"
+  ],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "great-day-improvements",
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "default": ""
+    },
+    "postLimit": {
+      "type": "number",
+      "default": 2
+    },
+    "getMoreGuidesUrl": {
+      "type": "string",
+      "default": "#"
+    },
+    "boxBgColor": {
+      "type": "string",
+      "default": "#00358A"
+    },
+    "headingColor": {
+      "type": "string",
+      "default": ""
+    },
+    "showHeading": {
+      "type": "boolean",
+      "default": true
+    },
+    "showButton": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

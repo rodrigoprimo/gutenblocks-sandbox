@@ -1,0 +1,100 @@
+@use "../../scss/abstracts";
+
+.team-section{
+    margin-bottom: var(--wp--custom--spacing--large-desktop);
+    @include abstracts.media-breakpoint ( max-1199 ) {
+        margin-bottom: var(--wp--custom--spacing--desktop);
+    }
+    @include abstracts.media-breakpoint ( max-991 ) {
+        margin-bottom: var(--wp--custom--spacing--tablet);
+    }
+    @include abstracts.media-breakpoint ( max-767 ) {
+        margin-bottom: var(--wp--custom--spacing--mobile);
+    }
+    &.has_bg_color{
+        padding: var(--wp--custom--spacing--large-desktop) 0;
+        @include abstracts.media-breakpoint ( max-1199 ) {
+            padding: var(--wp--custom--spacing--desktop) 0;
+        }
+        @include abstracts.media-breakpoint ( max-991 ) {
+            padding: var(--wp--custom--spacing--tablet) 0;
+        }
+        @include abstracts.media-breakpoint ( max-767 ) {
+            padding: var(--wp--custom--spacing--mobile) 0;
+        }
+    }
+    
+    .section-heading, .section-sub-heading{
+        max-width: 48%;
+        @include abstracts.media-breakpoint ( max-991 ) {
+            max-width: 100%;
+        }
+    }
+    .section-sub-heading{
+        letter-spacing: 0.05em;
+        margin-bottom: 48px;
+        @include abstracts.media-breakpoint ( max-767 ) {
+            margin-bottom: 35px;
+        }
+    }
+    .items{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 48px;
+        @include abstracts.media-breakpoint ( max-991 ) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        @include abstracts.media-breakpoint ( max-767 ) {
+            grid-template-columns: repeat(1, 1fr);
+            gap: 35px;
+            padding: 0 35px;
+        }
+        .item{
+            overflow: hidden;
+            .item-image{
+                position: relative;
+                padding-top: 100%;
+                margin-bottom: 27px;
+                img{
+                    position: absolute;
+                    left: 0;
+                    top: 0;
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    display: block;
+                    border-radius: 5px;
+                }
+            }
+            .item-content{
+                text-align: center;
+                h3{
+                    margin-bottom: 10px;
+                }
+            }
+        }
+    }
+    .slick-slider{
+        .slick-arrow{
+            &:before{
+                background-color: var(--team-slider-icons-color);
+            }
+            &.slick-prev{
+                left: 0;
+            }
+            &.slick-next{
+                right: 0;
+            }
+        }
+    
+        .slick-dots{
+            li {
+                button {
+                    &:before{
+                        background-color: var(--team-slider-icons-color);
+                    }
+                }
+            }
+        }
+    }
+}

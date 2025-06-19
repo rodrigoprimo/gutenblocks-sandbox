@@ -1,0 +1,42 @@
+@use "../../scss/abstracts";
+
+.site-footer__social-wrapper {
+  
+    .site-footer__social {
+        padding: 0;
+        display: flex;
+        align-items: center;
+        margin-bottom: 26px;
+        gap: clamp(1.5rem, 1.786vw + .357rem, 2.5rem);
+        list-style: none;
+        @include abstracts.media-breakpoint(max-767) {
+            justify-content: center;
+        }
+        .site-footer__social-icon {
+            display: inline-block;
+            width: 36px;
+            height: 36px;
+            background-color: var(--wp--preset--color--darkgray);
+            mask-size: contain;
+            transition: all 0.3s ease-in-out;
+            &.facebook {
+                mask: URL("~/src/blocks/social-share/facebook.svg") no-repeat center center;
+            }
+            &.linkedin {
+                mask: URL("~/src/blocks/social-share/linkedin.svg") no-repeat center center;
+            }
+            &.instagram {
+                mask: URL("~/src/blocks/social-share/instagram.svg") no-repeat center center;
+            }
+            &.twitter {
+                mask: URL("~/src/blocks/social-share/twitter.svg") no-repeat center center;
+            }
+            &.email_newsletter {
+                mask: URL("~/src/blocks/social-share/email-newsletter.svg") no-repeat center center;
+            }
+            &:hover {
+                background-color: var(--wp--preset--color--secondary);
+            }
+        }
+    }
+}

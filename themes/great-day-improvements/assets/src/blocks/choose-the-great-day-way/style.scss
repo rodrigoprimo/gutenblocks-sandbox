@@ -1,0 +1,121 @@
+@use "../../scss/abstracts";
+
+.choose-the-great-day-way-section{
+    margin-bottom: var(--wp--custom--spacing--large-desktop);
+    @include abstracts.media-breakpoint ( max-1199 ) {
+        margin-bottom: var(--wp--custom--spacing--desktop);
+    }
+    @include abstracts.media-breakpoint ( max-991 ) {
+        margin-bottom: var(--wp--custom--spacing--tablet);
+    }
+
+    .section-top{
+        width: 834px;
+        max-width: calc(50% + 50px);
+        margin-bottom: var(--wp--custom--spacing--large-desktop);
+        @include abstracts.media-breakpoint ( max-1199 ) {
+            margin-bottom: var(--wp--custom--spacing--desktop);
+        }
+        @include abstracts.media-breakpoint ( max-991 ) {
+            margin-bottom: var(--wp--custom--spacing--tablet);
+        }
+        @include abstracts.media-breakpoint ( max-767 ) {
+            max-width: 100%;
+            margin-bottom: var(--wp--custom--spacing--mobile);
+        }
+        .sub-heading{
+            margin-bottom: 48px;
+            @include abstracts.media-breakpoint ( max-767 ) {
+                margin-bottom: 35px;
+            }
+        }
+    }
+
+    .column-section{
+        display: flex;
+        gap: 50px;
+        @include abstracts.media-breakpoint ( max-767 ) {
+            flex-direction: column;
+        }
+        .column{
+            width: calc(50% - 25px);
+            box-shadow: 0px 7.12px 30.86px 11.87px #0000000F;
+            padding: 60px 50px;
+            border-radius: 5px;
+            @include abstracts.media-breakpoint ( max-767 ) {
+                width: 100%;
+                padding: 50px 20px;
+            }
+            .image-wrap{
+                position: relative;
+                padding-top: 74.42%;
+                margin-bottom: 48px;
+                @include abstracts.media-breakpoint ( max-767 ) {
+                    margin-bottom: 35px;
+                }
+                img{
+                    position: absolute;
+                    left: 0;
+                    top: 0;
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    border-radius: 5px;
+                }
+            }
+            .arrow-link{
+                display: flex;
+                align-items: center;
+                justify-content: flex-end;
+                font-weight: 600;
+                position: relative;
+                &:after{
+                    content: "";
+                    width: 24px;
+                    height: 24px;
+                    mask-image: URL('~/src/blocks/choose-the-great-day-way/ic-arrow-right-orange.svg');
+                    mask-repeat: no-repeat;
+                    mask-size: contain;
+                    margin-left: 15px;
+                    background-color: var(--wp--preset--color--orange);
+                }
+                a{
+                    color: inherit;
+                    &:before{
+                        content: "";
+                        position: absolute;
+                        left: 0;
+                        top: 0;
+                        width: 100%;
+                        height: 100%;
+                        z-index: 1;
+                    }
+                }
+            }
+            &:nth-child(1){
+                background-color: var(--wp--preset--color--lightgray);
+                .arrow-link{
+                    &:after{
+                        background-color: var(--card-link-icons-color-1);
+                    }
+                }
+            }
+            &:nth-child(2){
+                background-color: var(--wp--preset--color--primary);
+                h2, h3, p{
+                    color: var(--wp--preset--color--white);
+                }
+                p{
+                    a{
+                        color: inherit;
+                    }
+                }
+                .arrow-link{
+                    &:after{
+                        background-color: var(--card-link-icons-color-2);
+                    }
+                }
+            }
+        }
+    }
+}
